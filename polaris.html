@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en" style="">
+
+<head>
+    <meta charset="utf-8" data-next-head="">
+    <meta name="viewport" content="width=device-width" data-next-head="">
+    <link rel="shortcut icon" href="/portal/apps/storymaps/static/images/favicon-32x32.png">
+    <script>
+        if (typeof window !== 'undefined' && window.navigator && window.location) {
+                  var userAgent = window.navigator.userAgent || '';
+                  var unsupportedBrowser = /Trident\/\d+/i.test(userAgent) || /Edge\/\d+/i.test(userAgent);
+                  // if browser is unsupported, redirect to that page (before going any farther)
+                  if (unsupportedBrowser) {
+                    window.location.href = 'https://doc.arcgis.com/unsupported-browser/?referrer=/storymaps/unsupported-browser';
+                  }
+                }
+    </script>
+    <noscript data-n-css=""></noscript>
+    <script defer="" nomodule="" src="/portal/apps/storymaps/_next/static/chunks/polyfills-42372ed130431b0a.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/webpack-2fb020591a51d040.js" defer=""></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/framework-d7a3f48e0a462b21.js" defer=""></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/main-1fb2e6d34e3252f1.js" defer=""></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/pages/_app-fb8fa29029ae4c41.js" defer=""></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/28475-47c5853689342a4c.js" defer=""></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/pages/router-348eaf7db23382d4.js" defer=""></script>
+    <script src="/portal/apps/storymaps/_next/static/T5Vv7r4xRDEohVzMJwBCT/_buildManifest.js" defer=""></script>
+    <script src="/portal/apps/storymaps/_next/static/T5Vv7r4xRDEohVzMJwBCT/_ssgManifest.js" defer=""></script>
+    <style type="text/css" data-styled-jsx="">
+        :is(#storymaps-root,.storymaps-root-external){--focus-indicator-color-dark:#000;--focus-indicator-color-light:#fff}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        html{font-size:62.5%;padding:0;margin:0}div,ol,ul,li,p,h1,h2,h3,h4,h5,h6,span,figure,fieldset,textarea,pre,body,dl,dd,dt{margin:0;padding:0;-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box}li{text-indent:0;list-style-type:none}html[lang="zh-cn"] body,html[lang="zh-hk"] body,html[lang="zh-tw"] body{font-family:"Avenir Next World","Helvetica Neue","Microsoft JhengHei","Microsoft YaHei",sans-serif}body,input,textarea,select,button{font-family:"Avenir Next World",sans-serif}img,iframe{border:0}button{background-color:transparent;border:0;cursor:pointer;padding:0;margin:0;color:inherit}input::-ms-clear{display:none}fieldset{border:none}.visually-hidden:not(:focus):not(:active){width:1px;height:1px;overflow:hidden;white-space:nowrap;position:absolute;clip:rect(0,0,0,0);-webkit-clip-path:inset(50%);clip-path:inset(50%);border:0}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        :is(#storymaps-root,.storymaps-root-external) .visually-hidden:not(:focus):not(:active){width:1px!important;height:1px!important;overflow:hidden!important;white-space:nowrap!important;position:absolute!important;clip:rect(0,0,0,0)!important;-webkit-clip-path:inset(50%)!important;clip-path:inset(50%)!important;border:0!important}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        :where(#storymaps-root,.storymaps-root-external) *:focus-visible{outline:2px solid var(--focus-indicator-color-dark);-webkit-box-shadow:0 0 0 4px var(--focus-indicator-color-light);-moz-box-shadow:0 0 0 4px var(--focus-indicator-color-light);box-shadow:0 0 0 4px var(--focus-indicator-color-light);outline-offset:0}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        @font-face{font-family:"Avenir Next World";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0000-007F,u+0080-00FF,u+2000-206F,u+2070-209F,u+20A0-20CF,u+2100-214F,u+2200-22FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/09ab0626-bb45-4650-acc8-0182d693df02.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0000-007F,u+0080-00FF,u+2000-206F,u+2070-209F,u+20A0-20CF,u+2100-214F,u+2200-22FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/b9c5b839-db56-4419-8fcb-6ab661babb1d.woff2")}@font-face{font-family:"Avenir Next World";font-weight:500;font-style:normal;font-display:swap;unicode-range:u+0000-007F,u+0080-00FF,u+2000-206F,u+2070-209F,u+20A0-20CF,u+2100-214F,u+2200-22FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/a53dd870-d60f-11ec-9404-069abf4c3446.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0000-007F,u+0080-00FF,u+2000-206F,u+2070-209F,u+20A0-20CF,u+2100-214F,u+2200-22FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/074dfc70-6436-4f4b-9314-d1e69287aea1.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0000-007F,u+0080-00FF,u+2000-206F,u+2070-209F,u+20A0-20CF,u+2100-214F,u+2200-22FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/471f2b8b-e0d5-45a0-b033-d1cdb57fba1b.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0100-017F,u+0180-024F,u+02B0-02FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/09ab0626-bb45-4650-acc8-0182d693df02-002.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0100-017F,u+0180-024F,u+02B0-02FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/b9c5b839-db56-4419-8fcb-6ab661babb1d-002.woff2")}@font-face{font-family:"Avenir Next World";font-weight:500;font-style:normal;font-display:swap;unicode-range:u+0100-017F,u+0180-024F,u+02B0-02FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/a53dd870-d60f-11ec-9404-069abf4c3446-002.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0100-017F,u+0180-024F,u+02B0-02FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/074dfc70-6436-4f4b-9314-d1e69287aea1-002.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0100-017F,u+0180-024F,u+02B0-02FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/471f2b8b-e0d5-45a0-b033-d1cdb57fba1b-002.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0370-03FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/09ab0626-bb45-4650-acc8-0182d693df02-003.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0370-03FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/b9c5b839-db56-4419-8fcb-6ab661babb1d-003.woff2")}@font-face{font-family:"Avenir Next World";font-weight:500;font-style:normal;font-display:swap;unicode-range:u+0370-03FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/a53dd870-d60f-11ec-9404-069abf4c3446-003.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0370-03FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/074dfc70-6436-4f4b-9314-d1e69287aea1-003.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0370-03FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/471f2b8b-e0d5-45a0-b033-d1cdb57fba1b-003.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0400-04FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/09ab0626-bb45-4650-acc8-0182d693df02-004.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0400-04FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/b9c5b839-db56-4419-8fcb-6ab661babb1d-004.woff2")}@font-face{font-family:"Avenir Next World";font-weight:500;font-style:normal;font-display:swap;unicode-range:u+0400-04FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/a53dd870-d60f-11ec-9404-069abf4c3446-004.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0400-04FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/074dfc70-6436-4f4b-9314-d1e69287aea1-004.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0400-04FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/471f2b8b-e0d5-45a0-b033-d1cdb57fba1b-004.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+10A0-10FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/09ab0626-bb45-4650-acc8-0182d693df02-005.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+10A0-10FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/09ab0626-bb45-4650-acc8-0182d693df02-005.woff2")}@font-face{font-family:"Avenir Next World";font-weight:500;font-style:normal;font-display:swap;unicode-range:u+10A0-10FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/a53dd870-d60f-11ec-9404-069abf4c3446-005.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+10A0-10FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/074dfc70-6436-4f4b-9314-d1e69287aea1-005.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+10A0-10FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/074dfc70-6436-4f4b-9314-d1e69287aea1-005.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0600-06FF,u+FB50-FDFF,u+FE70-FEFF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/09ab0626-bb45-4650-acc8-0182d693df02-006.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0600-06FF,u+FB50-FDFF,u+FE70-FEFF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/09ab0626-bb45-4650-acc8-0182d693df02-006.woff2")}@font-face{font-family:"Avenir Next World";font-weight:500;font-style:normal;font-display:swap;unicode-range:u+0600-06FF,u+FB50-FDFF,u+FE70-FEFF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/a53dd870-d60f-11ec-9404-069abf4c3446-006.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0600-06FF,u+FB50-FDFF,u+FE70-FEFF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/074dfc70-6436-4f4b-9314-d1e69287aea1-006.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0600-06FF,u+FB50-FDFF,u+FE70-FEFF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/074dfc70-6436-4f4b-9314-d1e69287aea1-006.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0590-05FF,u+FB00-FB4F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/09ab0626-bb45-4650-acc8-0182d693df02-007.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0590-05FF,u+FB00-FB4F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/b9c5b839-db56-4419-8fcb-6ab661babb1d-007.woff2")}@font-face{font-family:"Avenir Next World";font-weight:500;font-style:normal;font-display:swap;unicode-range:u+0590-05FF,u+FB00-FB4F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/a53dd870-d60f-11ec-9404-069abf4c3446-007.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0590-05FF,u+FB00-FB4F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/074dfc70-6436-4f4b-9314-d1e69287aea1-007.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0590-05FF,u+FB00-FB4F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/471f2b8b-e0d5-45a0-b033-d1cdb57fba1b-007.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0E00-0E7F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/09ab0626-bb45-4650-acc8-0182d693df02-008.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0E00-0E7F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/09ab0626-bb45-4650-acc8-0182d693df02-008.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0E00-0E7F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/AvenirNextWorldBold_normal_normal-008.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0E00-0E7F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/AvenirNextWorldBold_normal_normal-008.woff2")}@font-face{font-family:"Avenir Next World";font-weight:500;font-style:normal;font-display:swap;unicode-range:u+0E00-0E7F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/a53dd870-d60f-11ec-9404-069abf4c3446-008.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+1E00-1EFF,u+0300-036F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/074dfc70-6436-4f4b-9314-d1e69287aea1-009.woff2")}@font-face{font-family:"Avenir Next World";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+1E00-1EFF,u+0300-036F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/074dfc70-6436-4f4b-9314-d1e69287aea1-009.woff2")}@font-face{font-family:"Avenir Next World";font-weight:500;font-style:normal;font-display:swap;unicode-range:u+1E00-1EFF,u+0300-036F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/a53dd870-d60f-11ec-9404-069abf4c3446-009.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+1E00-1EFF,u+0300-036F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/09ab0626-bb45-4650-acc8-0182d693df02-009.woff2")}@font-face{font-family:"Avenir Next World";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+1E00-1EFF,u+0300-036F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Avenir_Next_World/09ab0626-bb45-4650-acc8-0182d693df02-009.woff2")}
+    </style>
+    <title>Polaris V3</title>
+    <meta name="mobile-web-app-capable" content="yes" data-next-head="">
+    <meta name="apple-mobile-web-app-capable" content="yes" data-next-head="">
+    <meta name="format-detection" content="telephone=no" data-next-head="">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" data-next-head="">
+    <meta property="og:type" content="article" data-next-head="">
+    <meta property="og:title" content="ArcGIS StoryMaps" data-next-head="">
+    <meta property="og:url" content="https://axaxl-gis.cloud.esriuk.com" data-next-head="">
+    <meta property="og:site_name" content="ArcGIS StoryMaps" data-next-head="">
+    <meta property="og:image" content="https://axaxl-gis.cloud.esriuk.com/portal/apps/storymaps/static/images/social-sharing-card.jpeg" data-next-head="">
+    <meta name="twitter:card" content="summary_large_image" data-next-head="">
+    <meta name="twitter:creator" content="Esri" data-next-head="">
+    <meta name="twitter:url" content="https://axaxl-gis.cloud.esriuk.com" data-next-head="">
+    <meta name="twitter:title" content="ArcGIS StoryMaps" data-next-head="">
+    <meta name="twitter:image" content="https://axaxl-gis.cloud.esriuk.com/portal/apps/storymaps/static/images/social-sharing-card.jpeg" data-next-head="">
+    <meta name="twitter:domain" content="https://axaxl-gis.cloud.esriuk.com" data-next-head="">
+    <style type="text/css" data-styled-jsx="">
+        .toast-frame.jsx-2414235052{position:fixed;z-index:9999;top:8.4rem}html:not([dir='rtl']) .toast-frame.jsx-2414235052{right:2.4rem}html[dir='rtl'] .toast-frame.jsx-2414235052{left:2.4rem}
+    </style>
+    <meta property="og:description" content="Harness the power of maps to tell stories that matter. ArcGIS StoryMaps has everything you need to create remarkable stories that give your maps meaning." data-next-head="">
+    <meta name="twitter:description" content="Harness the power of maps to tell stories that matter. ArcGIS StoryMaps has everything you need to create remarkable stories that give your maps meaning." data-next-head="">
+    <style type="text/css" data-styled-jsx="">
+        .story-title.jsx-3910377929{overflow-wrap: break-word;            font-family:'Noto Serif', serif;font-size:calc(1.33rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-height:calc(2 * 1.65 * calc(1.33rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1)));}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .start-content.jsx-3784573643{display: grid; grid-auto-flow: column; grid-gap: 1.6rem; align-items: center; justify-content: center;}button.inherit.jsx-3784573643{color:inherit;text-align:inherit}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .content-container.jsx-639998660{padding:0 1.6rem;max-width:1280px;margin:0 auto;width:100%}@media(min-width:700px){.content-container.jsx-639998660{padding:0 1.6rem}}@media(min-width:960px){.content-container.jsx-639998660{padding:0 1.6rem}}@media(min-width:1280px){.content-container.jsx-639998660{padding:0 1.6rem}}body.basic-print .content-container.jsx-639998660{padding:0}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        body.print{width:7.5in;margin:0 auto}body.print .page-container{background:#FFFFFF}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .with-offset.jsx-1378200709{padding:undefined 0}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .preview-controls-container.jsx-1780825482{position:fixed;z-index:98;bottom:-webkit-calc(0rem + 4rem);bottom:-moz-calc(0rem + 4rem);bottom:calc(0rem + 4rem);right:7.2rem}html[dir='rtl'] .preview-controls-container.jsx-1780825482{right:unset;left:7.2rem}
+    </style>
+    <meta name="description" content="Mapping Risks, Securing Futures." class="jsx-1780825482" data-next-head="">
+    <style type="text/css" data-styled-jsx="">
+        .inline-actions-container.jsx-4159795719{display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-webkit-flex-direction:column;-moz-box-orient:vertical;-moz-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-box-align:center;-webkit-align-items:center;-moz-box-align:center;-ms-flex-align:center;align-items:center;margin:4.8rem 0}.inline-buttons.jsx-4159795719,.header-actions-container.jsx-4159795719{display: grid; grid-auto-flow: column; grid-gap: 0; align-items: center; justify-content: center;}@media(min-width:960px){.inline-actions-container.jsx-4159795719{margin:6.4rem 0}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .end-content.jsx-1151236930{display: grid; grid-auto-flow: column; grid-gap: 0; align-items: center; justify-content: center;}body.print .end-content.jsx-1151236930{display:none}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        span.jsx-202668538{display:inline-block;vertical-align:middle;line-height:0;-webkit-transform:rotate(0deg);-moz-transform:rotate(0deg);-ms-transform:rotate(0deg);-o-transform:rotate(0deg);transform:rotate(0deg)}svg.jsx-202668538{width:1.6rem;height:1.6rem;fill:currentColor}html[lang="ar"] .ar-flip.jsx-202668538{-webkit-transform:scale(-1,1);-moz-transform:scale(-1,1);-ms-transform:scale(-1,1);-o-transform:scale(-1,1);transform:scale(-1,1)}html[dir='rtl'] .rtl-flip.jsx-202668538{-webkit-transform:scale(-1,1);-moz-transform:scale(-1,1);-ms-transform:scale(-1,1);-o-transform:scale(-1,1);transform:scale(-1,1)}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .media-toolbar-button.flipped.jsx-fdb33912e95ade24{-webkit-transform:scale(-1,1);-moz-transform:scale(-1,1);-ms-transform:scale(-1,1);-o-transform:scale(-1,1);transform:scale(-1,1)}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .button.jsx-284567818,.icon-wrapper.jsx-284567818{font-size:1.4rem;font-weight:500;letter-spacing:0.02rem;line-height:2.4rem;      user-select: none;display: inline-grid; grid-auto-flow: column; grid-gap: 0.8rem; align-items: center; justify-content: center;      padding: calc(0.8rem - var(--border-width)) calc(1.6rem - var(--border-width));text-decoration:none;-webkit-border-radius:0.2rem;-moz-border-radius:0.2rem;border-radius:0.2rem}.button.jsx-284567818:not(.icon-button):not(.disabled)[aria-pressed="true"],.button.jsx-284567818:not(.icon-button):not(.disabled)[aria-pressed="true"]:hover,.icon-button.jsx-284567818:not(.disabled)[aria-pressed="true"]>*.jsx-284567818,.icon-button.jsx-284567818:not(.disabled)[aria-pressed="true"]:hover>*.jsx-284567818{color:#FFFFFF;background-color:#003836}.button.jsx-284567818{background-color:var(--color-bg-default);color:var(--color-fg-default);border:var(--border-width)solid transparent;--border-width:1px;--focus-indicator-width-inner:2px;--focus-indicator-width-outer:4px;--focus-indicator-outer-color:var(--focus-indicator-color-light);--focus-indicator-inner-color:var(--focus-indicator-color-dark)}.button.focus-indicator-inverted.jsx-284567818{--focus-indicator-outer-color:var(--focus-indicator-color-dark);--focus-indicator-inner-color:var(--focus-indicator-color-light)}.button.focus-indicator-inset.jsx-284567818{--focus-indicator-width-outer:3px}.button.jsx-284567818:not(.disabled):hover{background-color:var(--color-bg-hover)}.button.jsx-284567818:focus-visible{outline:var(--focus-indicator-width-inner)solid var(--focus-indicator-inner-color);outline-offset:0;-webkit-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color)}.button.focus-indicator-inset.jsx-284567818:focus-visible{outline-offset:-2px;-webkit-box-shadow:inset 0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);-moz-box-shadow:inset 0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);box-shadow:inset 0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color)}.button.jsx-284567818:active,.button[aria-haspopup][aria-expanded="true"].jsx-284567818,.button[aria-haspopup][aria-expanded="true"].jsx-284567818:hover{background-color:var(--color-bg-active)}.button.disabled.jsx-284567818{background-color:var(--color-bg-disabled);color:var(--color-fg-disabled)}.primary.jsx-284567818{--color-bg-default:#00807C;--color-bg-hover:#00615F;--color-bg-active:#003836;--color-bg-disabled:#C7D6D5;--color-fg-default:#F6FCFB;--color-fg-disabled:#F6FCFB}.secondary.jsx-284567818{--color-bg-default:transparent;--color-bg-hover:#E1F4F2;--color-bg-active:#D0EBE7;--color-bg-disabled:#F4F6F6;--color-fg-default:#001F1E;--color-fg-disabled:#A5BBBB;border-color:#00807C}.secondary.jsx-284567818:focus-visible{-webkit-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color)}.secondary.disabled.jsx-284567818{border-color:#C7D6D5}.secondary.disabled.jsx-284567818:focus-visible{-webkit-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color)}.dangerous.jsx-284567818{--color-bg-default:transparent;--color-bg-hover:#FFF1F0;--color-bg-active:#FEE9E6;--color-bg-disabled:transparent;--color-fg-default:#D43121;--color-fg-disabled:#D43121;border-color:#D43121}.dangerous.jsx-284567818:focus-visible{-webkit-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color)}.dangerous.disabled.jsx-284567818{border-color:#D43121}.dangerous.disabled.jsx-284567818:focus-visible{-webkit-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color)}.text.jsx-284567818{--color-bg-default:transparent;--color-bg-hover:#E1F4F2;--color-bg-active:#D0EBE7;--color-bg-disabled:transparent;--color-fg-default:#001F1E;--color-fg-disabled:#A5BBBB}.text-compact.jsx-284567818{--color-bg-default:transparent;--color-bg-hover:transparent;--color-bg-active:transparent;--color-bg-disabled:transparent;--color-fg-default:#001F1E;--color-fg-disabled:#A5BBBB;padding:-webkit-calc(0.8rem - var(--border-width))0;padding:-moz-calc(0.8rem - var(--border-width))0;padding:calc(0.8rem - var(--border-width))0}.floating.jsx-284567818{--color-bg-default:#FFFFFF;--color-bg-hover:#E1F4F2;--color-bg-active:#D0EBE7;--color-bg-disabled:#F4F6F6;--color-fg-default:#001F1E;--color-fg-disabled:#A5BBBB;box-shadow:0px 6px 10px 0px rgba(0, 0, 0, 0.1), 0px 1px 18px 0px rgba(0, 0, 0, 0.05), 0px 3px 5px -1px rgba(0, 0, 0, 0.03);}.floating.jsx-284567818:focus-visible{-webkit-filter:drop-shadow(2px 4px 3px rgba(0,0,0,.15));filter:drop-shadow(2px 4px 3px rgba(0,0,0,.15));-webkit-box-shadow:0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color)}.floating.disabled.jsx-284567818{-webkit-box-shadow:none;-moz-box-shadow:none;box-shadow:none}.floating.disabled.jsx-284567818:focus-visible{-webkit-filter:none;filter:none;-webkit-box-shadow:0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color)}.icon-wrapper.jsx-284567818{padding:0.8rem;line-height:0}.icon-button.jsx-284567818{padding:-webkit-calc(0.4rem - var(--border-width));padding:-moz-calc(0.4rem - var(--border-width));padding:calc(0.4rem - var(--border-width))}.icon-button.jsx-284567818>*.jsx-284567818{background-color:var(--color-bg-icon-default);color:var(--color-fg-icon-default)}.single-icon.large-icon.jsx-284567818>*.jsx-284567818{padding:0.4rem}.icon-button.jsx-284567818:not(.disabled):hover>*.jsx-284567818,.icon-button.jsx-284567818:not(.disabled):not([aria-haspopup])[aria-expanded]:hover>*.jsx-284567818{background-color:var(--color-bg-icon-hover)}.icon-button.jsx-284567818:not(.disabled):active>*.jsx-284567818,.icon-button.jsx-284567818:not(.disabled)[aria-haspopup][aria-expanded="true"]>*.jsx-284567818,.icon-button.jsx-284567818:not(.disabled)[aria-haspopup][aria-expanded="true"]:hover>*.jsx-284567818,.icon-button.jsx-284567818:not(.disabled):not([aria-haspopup])[aria-expanded]:active>*.jsx-284567818{color:var(--color-fg-icon-default);background-color:var(--color-bg-icon-active)}.icon-button.jsx-284567818:not(.disabled):not([aria-haspopup])[aria-expanded]>*.jsx-284567818{background-color:var(--color-bg-icon-default)}.icon-button.disabled.jsx-284567818>*.jsx-284567818{background-color:var(--color-bg-icon-disabled);color:var(--color-fg-icon-disabled)}.single-icon.jsx-284567818,.expandable-icon.jsx-284567818,.floating-icon.jsx-284567818,.outlined-icon.jsx-284567818{--color-bg-default:transparent;--color-bg-hover:transparent;--color-bg-active:transparent;--color-bg-disabled:transparent;--color-fg-default:transparent;--color-fg-disabled:transparent;--color-fg-icon-default:#001F1E;--color-bg-icon-hover:#E1F4F2;--color-bg-icon-active:#D0EBE7;--color-bg-icon-disabled:transparent;--color-fg-icon-disabled:#A5BBBB}.single-icon.jsx-284567818,.expandable-icon.jsx-284567818{--color-bg-icon-default:transparent}.floating-icon.jsx-284567818,.outlined-icon.jsx-284567818{--color-bg-icon-default:#FFFFFF}.outlined-icon.jsx-284567818{--color-bg-icon-disabled:#F4F6F6;border:none}.floating-icon.jsx-284567818>*.jsx-284567818{box-shadow:0px 3px 4px 0px rgba(0, 0, 0, 0.1), 0px 3px 3px -2px rgba(0, 0, 0, 0.05), 0px 1px 8px 0px rgba(0, 0, 0, 0.03);}.outlined-icon.jsx-284567818>*.jsx-284567818{border:var(--border-width)solid #C7D6D5;color:#00807C}.outlined-icon.vertical.jsx-284567818{padding:0.4rem 0.8rem}.outlined-icon.vertical.jsx-284567818>*.jsx-284567818{padding:-webkit-calc(0.8rem - var(--border-width))-webkit-calc(0.4rem - var(--border-width));padding:-moz-calc(0.8rem - var(--border-width))-moz-calc(0.4rem - var(--border-width));padding:calc(0.8rem - var(--border-width))calc(0.4rem - var(--border-width))}.outlined-icon.horizontal.jsx-284567818{padding:0.8rem 0.4rem}.outlined-icon.horizontal.jsx-284567818>*.jsx-284567818{padding:-webkit-calc(0.4rem - var(--border-width))-webkit-calc(0.8rem - var(--border-width));padding:-moz-calc(0.4rem - var(--border-width))-moz-calc(0.8rem - var(--border-width));padding:calc(0.4rem - var(--border-width))calc(0.8rem - var(--border-width))}.outlined-icon.jsx-284567818:not(.disabled):hover>*.jsx-284567818{border-color:#57C7C3}.outlined-icon[aria-expanded="true"][aria-haspopup].jsx-284567818:not(.disabled)>*.jsx-284567818{color:#00807C;background-color:var(--color-bg-icon-active);-webkit-box-shadow:inset 0 0 0 2px #00807C;-moz-box-shadow:inset 0 0 0 2px #00807C;box-shadow:inset 0 0 0 2px #00807C}.outlined-icon[aria-expanded="true"][aria-haspopup].jsx-284567818:not(.disabled)>*.jsx-284567818:focus-visible{-webkit-box-shadow:inset 0 0 0 2px #00807C,0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color);-moz-box-shadow:inset 0 0 0 2px #00807C,0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color);box-shadow:inset 0 0 0 2px #00807C,0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color)}.block.jsx-284567818{width:100%;text-align:center}.disabled.jsx-284567818{cursor:not-allowed}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .divider.jsx-4069786655{width:1px;height:-webkit-calc(100% - 2 * 0.4rem);height:-moz-calc(100% - 2 * 0.4rem);height:calc(100% - 2 * 0.4rem);margin:0 0.4rem;background-color:#C7D6D5}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .preview-controls.jsx-138918538{display: grid; grid-auto-flow: column; grid-gap: 0; align-items: center; justify-content: center;;box-shadow:0px 9px 12px 1px rgba(0, 0, 0, 0.1), 0px 3px 16px 2px rgba(0, 0, 0, 0.05), 0px 5px 6px -3px rgba(0, 0, 0, 0.03);            background-color: #FFFFFF;-webkit-border-radius:0.2rem;-moz-border-radius:0.2rem;border-radius:0.2rem;color:inherit}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .draft-preview-banner.jsx-1981040779{position:absolute;top:6.4rem;left:0;width:100%;z-index:1}body.print .draft-preview-banner.jsx-1981040779{display:none}body.frame{-webkit-touch-callout:none;-webkit-user-select:none}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .viewer-main.jsx-412516785{min-height:-webkit-calc(100vh - 6.4rem);min-height:-moz-calc(100vh - 6.4rem);min-height:calc(100vh - 6.4rem)}.viewer-main.device-preview.jsx-412516785{min-height:0}body.print .viewer-main.jsx-412516785{min-height:0}@supports(height:1svh){.viewer-main.jsx-412516785{min-height:-webkit-calc(100svh - 6.4rem);min-height:-moz-calc(100svh - 6.4rem);min-height:calc(100svh - 6.4rem)}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .skip-link.jsx-182104601{left:0.8rem;top:0.8rem;z-index:100}.skip-link.underline.jsx-182104601{text-decoration:underline}html[dir='rtl'] .skip-link.jsx-182104601{left:unset;right:0.8rem}.skip-link.theme-styled.jsx-182104601{color:#002625;background:#ff4e56}.skip-link.theme-styled.jsx-182104601:hover,.skip-link.theme-styled.jsx-182104601:active,.skip-link.theme-styled.jsx-182104601:focus-visible{background-color:#ff4e56}.skip-link.jsx-182104601:focus-visible{position:absolute;padding:0.8rem 1.6rem}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .button.jsx-4197127177,.icon-wrapper.jsx-4197127177{font-size:1.4rem;font-weight:500;letter-spacing:0.02rem;line-height:2.4rem;      user-select: none;display: inline-grid; grid-auto-flow: column; grid-gap: 0.8rem; align-items: center; justify-content: center;      padding: calc(0.8rem - var(--border-width)) calc(1.6rem - var(--border-width));text-decoration:none;-webkit-border-radius:0.2rem;-moz-border-radius:0.2rem;border-radius:0.2rem}.button.jsx-4197127177:not(.icon-button):not(.disabled)[aria-pressed="true"],.button.jsx-4197127177:not(.icon-button):not(.disabled)[aria-pressed="true"]:hover,.icon-button.jsx-4197127177:not(.disabled)[aria-pressed="true"]>*.jsx-4197127177,.icon-button.jsx-4197127177:not(.disabled)[aria-pressed="true"]:hover>*.jsx-4197127177{color:#0B0F0F;background-color:#E1F4F2}.button.jsx-4197127177{background-color:var(--color-bg-default);color:var(--color-fg-default);border:var(--border-width)solid transparent;--border-width:1px;--focus-indicator-width-inner:2px;--focus-indicator-width-outer:4px;--focus-indicator-outer-color:var(--focus-indicator-color-light);--focus-indicator-inner-color:var(--focus-indicator-color-dark)}.button.focus-indicator-inverted.jsx-4197127177{--focus-indicator-outer-color:var(--focus-indicator-color-dark);--focus-indicator-inner-color:var(--focus-indicator-color-light)}.button.focus-indicator-inset.jsx-4197127177{--focus-indicator-width-outer:3px}.button.jsx-4197127177:not(.disabled):hover{background-color:var(--color-bg-hover)}.button.jsx-4197127177:focus-visible{outline:var(--focus-indicator-width-inner)solid var(--focus-indicator-inner-color);outline-offset:0;-webkit-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color)}.button.focus-indicator-inset.jsx-4197127177:focus-visible{outline-offset:-2px;-webkit-box-shadow:inset 0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);-moz-box-shadow:inset 0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);box-shadow:inset 0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color)}.button.jsx-4197127177:active,.button[aria-haspopup][aria-expanded="true"].jsx-4197127177,.button[aria-haspopup][aria-expanded="true"].jsx-4197127177:hover{background-color:var(--color-bg-active)}.button.disabled.jsx-4197127177{background-color:var(--color-bg-disabled);color:var(--color-fg-disabled)}.primary.jsx-4197127177{--color-bg-default:#57C7C3;--color-bg-hover:#9AE0D9;--color-bg-active:#E1F4F2;--color-bg-disabled:#455959;--color-fg-default:#001F1E;--color-fg-disabled:#001F1E}.secondary.jsx-4197127177{--color-bg-default:transparent;--color-bg-hover:#003836;--color-bg-active:#004D4C;--color-bg-disabled:#1B2727;--color-fg-default:#F6FCFB;--color-fg-disabled:#5B7675;border-color:#57C7C3}.secondary.jsx-4197127177:focus-visible{-webkit-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color)}.secondary.disabled.jsx-4197127177{border-color:#455959}.secondary.disabled.jsx-4197127177:focus-visible{-webkit-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color)}.dangerous.jsx-4197127177{--color-bg-default:transparent;--color-bg-hover:#3D0600;--color-bg-active:#61110A;--color-bg-disabled:transparent;--color-fg-default:#F59D94;--color-fg-disabled:#F59D94;border-color:#F59D94}.dangerous.jsx-4197127177:focus-visible{-webkit-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color)}.dangerous.disabled.jsx-4197127177{border-color:#F59D94}.dangerous.disabled.jsx-4197127177:focus-visible{-webkit-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-width-outer)var(--focus-indicator-outer-color)}.text.jsx-4197127177{--color-bg-default:transparent;--color-bg-hover:#003836;--color-bg-active:#004D4C;--color-bg-disabled:transparent;--color-fg-default:#F6FCFB;--color-fg-disabled:#5B7675}.text-compact.jsx-4197127177{--color-bg-default:transparent;--color-bg-hover:transparent;--color-bg-active:transparent;--color-bg-disabled:transparent;--color-fg-default:#F6FCFB;--color-fg-disabled:#5B7675;padding:-webkit-calc(0.8rem - var(--border-width))0;padding:-moz-calc(0.8rem - var(--border-width))0;padding:calc(0.8rem - var(--border-width))0}.floating.jsx-4197127177{--color-bg-default:#0B0F0F;--color-bg-hover:#003836;--color-bg-active:#004D4C;--color-bg-disabled:#1B2727;--color-fg-default:#F6FCFB;--color-fg-disabled:#5B7675;box-shadow:0px 6px 10px 0px rgba(0, 0, 0, 0.1), 0px 1px 18px 0px rgba(0, 0, 0, 0.05), 0px 3px 5px -1px rgba(0, 0, 0, 0.03);}.floating.jsx-4197127177:focus-visible{-webkit-filter:drop-shadow(2px 4px 3px rgba(0,0,0,.15));filter:drop-shadow(2px 4px 3px rgba(0,0,0,.15));-webkit-box-shadow:0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color)}.floating.disabled.jsx-4197127177{-webkit-box-shadow:none;-moz-box-shadow:none;box-shadow:none}.floating.disabled.jsx-4197127177:focus-visible{-webkit-filter:none;filter:none;-webkit-box-shadow:0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color);-moz-box-shadow:0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color);box-shadow:0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color)}.icon-wrapper.jsx-4197127177{padding:0.8rem;line-height:0}.icon-button.jsx-4197127177{padding:-webkit-calc(0.4rem - var(--border-width));padding:-moz-calc(0.4rem - var(--border-width));padding:calc(0.4rem - var(--border-width))}.icon-button.jsx-4197127177>*.jsx-4197127177{background-color:var(--color-bg-icon-default);color:var(--color-fg-icon-default)}.single-icon.large-icon.jsx-4197127177>*.jsx-4197127177{padding:0.4rem}.icon-button.jsx-4197127177:not(.disabled):hover>*.jsx-4197127177,.icon-button.jsx-4197127177:not(.disabled):not([aria-haspopup])[aria-expanded]:hover>*.jsx-4197127177{background-color:var(--color-bg-icon-hover)}.icon-button.jsx-4197127177:not(.disabled):active>*.jsx-4197127177,.icon-button.jsx-4197127177:not(.disabled)[aria-haspopup][aria-expanded="true"]>*.jsx-4197127177,.icon-button.jsx-4197127177:not(.disabled)[aria-haspopup][aria-expanded="true"]:hover>*.jsx-4197127177,.icon-button.jsx-4197127177:not(.disabled):not([aria-haspopup])[aria-expanded]:active>*.jsx-4197127177{color:var(--color-fg-icon-default);background-color:var(--color-bg-icon-active)}.icon-button.jsx-4197127177:not(.disabled):not([aria-haspopup])[aria-expanded]>*.jsx-4197127177{background-color:var(--color-bg-icon-default)}.icon-button.disabled.jsx-4197127177>*.jsx-4197127177{background-color:var(--color-bg-icon-disabled);color:var(--color-fg-icon-disabled)}.single-icon.jsx-4197127177,.expandable-icon.jsx-4197127177,.floating-icon.jsx-4197127177,.outlined-icon.jsx-4197127177{--color-bg-default:transparent;--color-bg-hover:transparent;--color-bg-active:transparent;--color-bg-disabled:transparent;--color-fg-default:transparent;--color-fg-disabled:transparent;--color-fg-icon-default:#F6FCFB;--color-bg-icon-hover:#003836;--color-bg-icon-active:#004D4C;--color-bg-icon-disabled:transparent;--color-fg-icon-disabled:#5B7675}.single-icon.jsx-4197127177,.expandable-icon.jsx-4197127177{--color-bg-icon-default:transparent}.floating-icon.jsx-4197127177,.outlined-icon.jsx-4197127177{--color-bg-icon-default:#0B0F0F}.outlined-icon.jsx-4197127177{--color-bg-icon-disabled:#1B2727;border:none}.floating-icon.jsx-4197127177>*.jsx-4197127177{box-shadow:0px 3px 4px 0px rgba(0, 0, 0, 0.1), 0px 3px 3px -2px rgba(0, 0, 0, 0.05), 0px 1px 8px 0px rgba(0, 0, 0, 0.03);}.outlined-icon.jsx-4197127177>*.jsx-4197127177{border:var(--border-width)solid #455959;color:#57C7C3}.outlined-icon.vertical.jsx-4197127177{padding:0.4rem 0.8rem}.outlined-icon.vertical.jsx-4197127177>*.jsx-4197127177{padding:-webkit-calc(0.8rem - var(--border-width))-webkit-calc(0.4rem - var(--border-width));padding:-moz-calc(0.8rem - var(--border-width))-moz-calc(0.4rem - var(--border-width));padding:calc(0.8rem - var(--border-width))calc(0.4rem - var(--border-width))}.outlined-icon.horizontal.jsx-4197127177{padding:0.8rem 0.4rem}.outlined-icon.horizontal.jsx-4197127177>*.jsx-4197127177{padding:-webkit-calc(0.4rem - var(--border-width))-webkit-calc(0.8rem - var(--border-width));padding:-moz-calc(0.4rem - var(--border-width))-moz-calc(0.8rem - var(--border-width));padding:calc(0.4rem - var(--border-width))calc(0.8rem - var(--border-width))}.outlined-icon.jsx-4197127177:not(.disabled):hover>*.jsx-4197127177{border-color:#00807C}.outlined-icon[aria-expanded="true"][aria-haspopup].jsx-4197127177:not(.disabled)>*.jsx-4197127177{color:#57C7C3;background-color:var(--color-bg-icon-active);-webkit-box-shadow:inset 0 0 0 2px #57C7C3;-moz-box-shadow:inset 0 0 0 2px #57C7C3;box-shadow:inset 0 0 0 2px #57C7C3}.outlined-icon[aria-expanded="true"][aria-haspopup].jsx-4197127177:not(.disabled)>*.jsx-4197127177:focus-visible{-webkit-box-shadow:inset 0 0 0 2px #57C7C3,0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color);-moz-box-shadow:inset 0 0 0 2px #57C7C3,0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color);box-shadow:inset 0 0 0 2px #57C7C3,0 0 0 var(--focus-indicator-outer-width)var(--focus-indicator-outer-color)}.block.jsx-4197127177{width:100%;text-align:center}.disabled.jsx-4197127177{cursor:not-allowed}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        @font-face{font-family:"Klint";font-weight:700;font-style:normal;font-display:swap;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Klint/0f718d6d-e70a-4cfe-87c9-0e25cc26ddda.woff2")}@font-face{font-family:"Klint";font-weight:700;font-style:italic;font-display:swap;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Klint/46f88441-703e-4c52-9ab6-1e4f151a867f.woff2")}@font-face{font-family:"Klint";font-weight:400;font-style:normal;font-display:swap;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Klint/e9855c22-de10-4f5f-8f6a-101d6d46b9fc.woff2")}@font-face{font-family:"Klint";font-weight:400;font-style:italic;font-display:swap;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Klint/911031de-7493-4abe-be9b-067122735cda.woff2")}@font-face{font-family:"Klint";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0100-017F,u+0180-024F,u+1E00-1EFF,u+02B0-02FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Klint/0f718d6d-e70a-4cfe-87c9-0e25cc26ddda-002.woff2")}@font-face{font-family:"Klint";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0100-017F,u+0180-024F,u+1E00-1EFF,u+02B0-02FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Klint/46f88441-703e-4c52-9ab6-1e4f151a867f-002.woff2")}@font-face{font-family:"Klint";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0100-017F,u+0180-024F,u+1E00-1EFF,u+02B0-02FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Klint/e9855c22-de10-4f5f-8f6a-101d6d46b9fc-002.woff2")}@font-face{font-family:"Klint";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0100-017F,u+0180-024F,u+1E00-1EFF,u+02B0-02FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Klint/911031de-7493-4abe-be9b-067122735cda-002.woff2")}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        @font-face{font-family:"Noto Serif";font-weight:700;font-style:normal;font-display:swap;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Law1J5X9T9RW6j9bNdOwzTRWUds1JAJEwI7m8ThqY178g6WEyDH7tr5V8-tu9-2.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:italic;font-display:swap;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Vaw1J5X9T9RW6j9bNfFIu0RWece9LOociGbfRATmd0L0i528xCXjvrYlg_N2-u0o-2.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:normal;font-display:swap;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Iaw1J5X9T9RW6j9bNTFUcbxi-RtNpHqlRbvWZSh6b2rAs7WU3D2HwtJJ4-2.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:italic;font-display:swap;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Kaw1J5X9T9RW6j9bNfFIWaDq8fMV7JKc8IdacTRyZ1L4v6GM1DX3sspR7-9k-2.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0100-017F,u+0180-024F,u+1E00-1EFF,u+02B0-02FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Law1J5X9T9RW6j9bNdOwzTRWUds1JAJEwI7m8ThqY178g6WEyDH7tr5V8-tu9-2-002.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0100-017F,u+0180-024F,u+1E00-1EFF,u+02B0-02FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Vaw1J5X9T9RW6j9bNfFIu0RWece9LOociGbfRATmd0L0i528xCXjvrYlg_N2-u0o-2-002.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0100-017F,u+0180-024F,u+1E00-1EFF,u+02B0-02FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Iaw1J5X9T9RW6j9bNTFUcbxi-RtNpHqlRbvWZSh6b2rAs7WU3D2HwtJJ4-2-002.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0100-017F,u+0180-024F,u+1E00-1EFF,u+02B0-02FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Kaw1J5X9T9RW6j9bNfFIWaDq8fMV7JKc8IdacTRyZ1L4v6GM1DX3sspR7-9k-2-002.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0370-03FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Law1J5X9T9RW6j9bNdOwzTRWUds1JAJEwI7m8ThqY178g6WEyDH7tr5V8-tu9-2-003.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0370-03FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Vaw1J5X9T9RW6j9bNfFIu0RWece9LOociGbfRATmd0L0i528xCXjvrYlg_N2-u0o-2-003.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0370-03FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Iaw1J5X9T9RW6j9bNTFUcbxi-RtNpHqlRbvWZSh6b2rAs7WU3D2HwtJJ4-2-003.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0370-03FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Kaw1J5X9T9RW6j9bNfFIWaDq8fMV7JKc8IdacTRyZ1L4v6GM1DX3sspR7-9k-2-003.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0400-04FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Law1J5X9T9RW6j9bNdOwzTRWUds1JAJEwI7m8ThqY178g6WEyDH7tr5V8-tu9-2-004.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0400-04FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Vaw1J5X9T9RW6j9bNfFIu0RWece9LOociGbfRATmd0L0i528xCXjvrYlg_N2-u0o-2-004.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0400-04FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Iaw1J5X9T9RW6j9bNTFUcbxi-RtNpHqlRbvWZSh6b2rAs7WU3D2HwtJJ4-2-004.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0400-04FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Kaw1J5X9T9RW6j9bNfFIWaDq8fMV7JKc8IdacTRyZ1L4v6GM1DX3sspR7-9k-2-004.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+10A0-10FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Law1J5X9T9RW6j9bNdOwzTRWUds1JAJEwI7m8ThqY178g6WEyDH7tr5V8-tu9-2-005.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+10A0-10FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Law1J5X9T9RW6j9bNdOwzTRWUds1JAJEwI7m8ThqY178g6WEyDH7tr5V8-tu9-2-005.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+10A0-10FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Iaw1J5X9T9RW6j9bNTFUcbxi-RtNpHqlRbvWZSh6b2rAs7WU3D2HwtJJ4-2-005.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+10A0-10FF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Iaw1J5X9T9RW6j9bNTFUcbxi-RtNpHqlRbvWZSh6b2rAs7WU3D2HwtJJ4-2-005.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0600-06FF,u+FB50-FDFF,u+FE70-FEFF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Law1J5X9T9RW6j9bNdOwzTRWUds1JAJEwI7m8ThqY178g6WEyDH7tr5V8-tu9-2-006.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0600-06FF,u+FB50-FDFF,u+FE70-FEFF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Law1J5X9T9RW6j9bNdOwzTRWUds1JAJEwI7m8ThqY178g6WEyDH7tr5V8-tu9-2-006.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0600-06FF,u+FB50-FDFF,u+FE70-FEFF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Iaw1J5X9T9RW6j9bNTFUcbxi-RtNpHqlRbvWZSh6b2rAs7WU3D2HwtJJ4-2-006.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0600-06FF,u+FB50-FDFF,u+FE70-FEFF;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Iaw1J5X9T9RW6j9bNTFUcbxi-RtNpHqlRbvWZSh6b2rAs7WU3D2HwtJJ4-2-006.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0590-05FF,u+FB00-FB4F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Law1J5X9T9RW6j9bNdOwzTRWUds1JAJEwI7m8ThqY178g6WEyDH7tr5V8-tu9-2-007.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0590-05FF,u+FB00-FB4F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Law1J5X9T9RW6j9bNdOwzTRWUds1JAJEwI7m8ThqY178g6WEyDH7tr5V8-tu9-2-007.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0590-05FF,u+FB00-FB4F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Iaw1J5X9T9RW6j9bNTFUcbxi-RtNpHqlRbvWZSh6b2rAs7WU3D2HwtJJ4-2-007.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0590-05FF,u+FB00-FB4F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Iaw1J5X9T9RW6j9bNTFUcbxi-RtNpHqlRbvWZSh6b2rAs7WU3D2HwtJJ4-2-007.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+0E00-0E7F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Law1J5X9T9RW6j9bNdOwzTRWUds1JAJEwI7m8ThqY178g6WEyDH7tr5V8-tu9-2-008.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+0E00-0E7F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Law1J5X9T9RW6j9bNdOwzTRWUds1JAJEwI7m8ThqY178g6WEyDH7tr5V8-tu9-2-008.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+0E00-0E7F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Iaw1J5X9T9RW6j9bNTFUcbxi-RtNpHqlRbvWZSh6b2rAs7WU3D2HwtJJ4-2-008.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+0E00-0E7F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Iaw1J5X9T9RW6j9bNTFUcbxi-RtNpHqlRbvWZSh6b2rAs7WU3D2HwtJJ4-2-008.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:normal;font-display:swap;unicode-range:u+1E00-1EFF,u+0300-036F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Law1J5X9T9RW6j9bNdOwzTRWUds1JAJEwI7m8ThqY178g6WEyDH7tr5V8-tu9-2-009.woff2")}@font-face{font-family:"Noto Serif";font-weight:700;font-style:italic;font-display:swap;unicode-range:u+1E00-1EFF,u+0300-036F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Vaw1J5X9T9RW6j9bNfFIu0RWece9LOociGbfRATmd0L0i528xCXjvrYlg_N2-u0o-2-009.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:normal;font-display:swap;unicode-range:u+1E00-1EFF,u+0300-036F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Iaw1J5X9T9RW6j9bNTFUcbxi-RtNpHqlRbvWZSh6b2rAs7WU3D2HwtJJ4-2-009.woff2")}@font-face{font-family:"Noto Serif";font-weight:400;font-style:italic;font-display:swap;unicode-range:u+1E00-1EFF,u+0300-036F;src:url("/portal/apps/storymaps/static/storymaps-website-common/fonts/Noto_Serif/ga6Kaw1J5X9T9RW6j9bNfFIWaDq8fMV7JKc8IdacTRyZ1L4v6GM1DX3sspR7-9k-2-009.woff2")}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .story-overlay.jsx-1657489864{background-color:#00008F;position:fixed;width:100%;height:100%;top:0;left:0;right:0;bottom:0;z-index:2;opacity:1;pointer-events:none}.fade-in.jsx-1657489864{-webkit-animation:fadeIn 250ms ease-in;-moz-animation:fadeIn 250ms ease-in;-o-animation:fadeIn 250ms ease-in;animation:fadeIn 250ms ease-in}@-webkit-keyframes fadeIn{0%{opacity:0}100%{opacity:1}}@-moz-keyframes fadeIn{0%{opacity:0}100%{opacity:1}}@-o-keyframes fadeIn{0%{opacity:0}100%{opacity:1}}@keyframes fadeIn{0%{opacity:0}100%{opacity:1}}.fade-out.jsx-1657489864{-webkit-animation:fadeOut 250ms ease-out;-moz-animation:fadeOut 250ms ease-out;-o-animation:fadeOut 250ms ease-out;animation:fadeOut 250ms ease-out}@-webkit-keyframes fadeOut{0%{opacity:1}100%{opacity:0}}@-moz-keyframes fadeOut{0%{opacity:1}100%{opacity:0}}@-o-keyframes fadeOut{0%{opacity:1}100%{opacity:0}}@keyframes fadeOut{0%{opacity:1}100%{opacity:0}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        span.jsx-242371647{display:inline-block;vertical-align:middle;line-height:0;-webkit-transform:rotate(0deg);-moz-transform:rotate(0deg);-ms-transform:rotate(0deg);-o-transform:rotate(0deg);transform:rotate(0deg)}svg.jsx-242371647{width:2.4rem;height:2.4rem;fill:#ff4e56}html[lang="ar"] .ar-flip.jsx-242371647{-webkit-transform:scale(-1,1);-moz-transform:scale(-1,1);-ms-transform:scale(-1,1);-o-transform:scale(-1,1);transform:scale(-1,1)}html[dir='rtl'] .rtl-flip.jsx-242371647{-webkit-transform:scale(-1,1);-moz-transform:scale(-1,1);-ms-transform:scale(-1,1);-o-transform:scale(-1,1);transform:scale(-1,1)}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .arrow.jsx-1481384307{position:absolute;display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-webkit-align-items:center;-moz-box-align:center;-ms-flex-align:center;align-items:center;background-image:-webkit-linear-gradient(to left,rgba(0,0,163,0.4),#0000b8 100%);background-image:-moz-linear-gradient(to left,rgba(0,0,163,0.4),#0000b8 100%);background-image:-o-linear-gradient(to left,rgba(0,0,163,0.4),#0000b8 100%);background-image:linear-gradient(to left,rgba(0,0,163,0.4),#0000b8 100%);padding:0 1.6rem;top:0;bottom:0}.left.jsx-1481384307{left:0;display:none}.right.jsx-1481384307{right:0;display:none}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .page-anchor-link.jsx-3241989255{white-space:nowrap;color:inherit;text-decoration:none;cursor:pointer;border-bottom:1px solid transparent}@media(hover:hover){.page-anchor-link.jsx-3241989255:hover{border-bottom:1px solid #ff4e56}}[aria-current="true"].page-anchor-link.jsx-3241989255{border-bottom:2px solid #ff4e56}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .arrow.jsx-1889170152{position:absolute;display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-webkit-align-items:center;-moz-box-align:center;-ms-flex-align:center;align-items:center;background-image:-webkit-linear-gradient(to right,rgba(0,0,163,0.4),#0000b8 100%);background-image:-moz-linear-gradient(to right,rgba(0,0,163,0.4),#0000b8 100%);background-image:-o-linear-gradient(to right,rgba(0,0,163,0.4),#0000b8 100%);background-image:linear-gradient(to right,rgba(0,0,163,0.4),#0000b8 100%);padding:0 1.6rem;top:0;bottom:0}.left.jsx-1889170152{left:0;display:none}.right.jsx-1889170152{right:0;display:none}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .bar-container.jsx-3614676126{height:6.4rem;display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-webkit-align-items:center;-moz-box-align:center;-ms-flex-align:center;align-items:center}.content.jsx-3614676126{width:100%;height:100%;display: grid; grid-auto-flow: column; grid-gap: 3.2rem; align-items: center; justify-content: center;;margin:0 6.4rem;overflow-x:scroll;-ms-overflow-style:none;scrollbar-width:none}.content.jsx-3614676126::-webkit-scrollbar{display:none;width:0}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .navigation-viewer.jsx-2720400333{background-color:#0000a3;color:#FFFFFF;border-bottom:1px solid #0000b8;font-family:'Noto Serif', serif;font-size:calc(1.33rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}@media(min-width:700px){.navigation-viewer.jsx-2720400333{font-family:'Noto Serif', serif;font-size:calc(1.6rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}}body.print .navigation-viewer.jsx-2720400333{display:none}.layout-wrapper.navigation-bar{position:-webkit-sticky;position:sticky;top:6.4rem;z-index:13}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .layout-wrapper.jsx-1675749781{--small-and-print-margin-top:0rem;--small-and-print-margin-bottom:3.2rem;margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom);break-inside: avoid;            clear: both}.layout-wrapper.text-cursor.jsx-1675749781{cursor:text}@media(min-width:700px){.layout-wrapper.jsx-1675749781{margin-top:0rem;margin-bottom:3.2rem}}@media(min-width:960px){.layout-wrapper.jsx-1675749781{margin-top:0rem;margin-bottom:3.2rem}}body.basic-print .layout-wrapper.jsx-1675749781{margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom)}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        body{;background-color:#00008F}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .story.jsx-3003113446{padding-bottom:0;position:relative;z-index:0}.story-content-clearfix.jsx-3003113446{clear:both}body.print{background-color:#f2f2f2;background:#f2f2f2;color:#001C1B}@media print{body.print{background-color:#FFFFFF}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        img.is-svg.jsx-2894743052{min-width:4rem}img.jsx-2894743052{max-height:4rem;max-width:12rem}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .viewer-header.jsx-2856315549{position:-webkit-sticky;position:sticky;top:0;left:0rem;right:0rem;z-index:99;color:#FFFFFF;background-color:#00008F;border-bottom:1px solid #0a0aff}.viewer-header.disabled.jsx-2856315549{pointer-events:none}.content.jsx-2856315549{display: grid; grid-auto-flow: column; grid-gap: 3.2rem; align-items: center; justify-content: space-between;;height:-webkit-calc(6.4rem - 1px);height:-moz-calc(6.4rem - 1px);height:calc(6.4rem - 1px)}body.print .viewer-header.jsx-2856315549{position:relative;color:#001C1B;background-color:#FFFFFF;padding:0 1.6rem;-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box}body.print .viewer-header.jsx-2856315549{display:block}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .sc-title.jsx-da8806f5db30298c{padding:0.8rem 0px;margin-bottom:1.6rem}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .sc-title.jsx-9568c88d8b99fee3,.sc-summary.jsx-9568c88d8b99fee3,.sc-byline.jsx-9568c88d8b99fee3{text-wrap:balance;padding:0;overflow-wrap: break-word;        margin-top: 0;-webkit-margin-start:0;-moz-margin-start:0;margin-inline-start:0;-webkit-margin-end:0;-moz-margin-end:0;margin-inline-end:0}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .sc-summary.jsx-306e7df84cad8529{padding:0.8rem 0px}.sc-summary.stacked.jsx-306e7df84cad8529{margin-bottom:1.6rem}@media(min-width:700px){.sc-summary.stacked.jsx-306e7df84cad8529{margin-bottom:3.2rem}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .sc-published-date.jsx-2152060930{white-space:nowrap;font-family:'Noto Serif', serif;font-size:calc(1.33rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;            color: #FFFFFF;text-shadow:undefined}@media(min-width:700px){.sc-published-date.jsx-2152060930{font-family:'Noto Serif', serif;font-size:calc(1.6rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}.sc-published-date.viewer.is-showing-avatar.jsx-2152060930{-webkit-margin-start:0.8rem;-moz-margin-start:0.8rem;margin-inline-start:0.8rem}.sc-published-date.viewer.is-showing-avatar.with-divider.jsx-2152060930{-webkit-margin-start:0;-moz-margin-start:0;margin-inline-start:0}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .sc-metadata.jsx-2177307917{display:initial;width:-webkit-fit-content;width:-moz-fit-content;width:fit-content;margin:auto;text-align:start}.sc-metadata.with-divider.jsx-2177307917{display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex;-webkit-box-orient:horizontal;-webkit-box-direction:normal;-webkit-flex-direction:row;-moz-box-orient:horizontal;-moz-box-direction:normal;-ms-flex-direction:row;flex-direction:row;-webkit-box-align:center;-webkit-align-items:center;-moz-box-align:center;-ms-flex-align:center;align-items:center;gap:0.8rem;margin:0;-webkit-box-flex:1;-webkit-flex:1;-moz-box-flex:1;-ms-flex:1;flex:1}.divider.jsx-2177307917{width:1px;-webkit-align-self:stretch;-ms-flex-item-align:stretch;align-self:stretch;background-color:#FFFFFF}.stacked-container.jsx-2177307917{display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-webkit-flex-direction:column;-moz-box-orient:vertical;-moz-box-direction:normal;-ms-flex-direction:column;flex-direction:column}@media(min-width:700px){.sc-metadata.jsx-2177307917{text-align:start}.sc-metadata.with-divider.jsx-2177307917{gap:1.6rem}}@media(min-width:960px){.sc-metadata.jsx-2177307917{text-align:start}.sc-metadata.with-divider.jsx-2177307917{gap:3.2rem}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        body.print .sc-title,.sc-title{color: #FFFFFF; caret-color: #FFFFFF;        text-shadow: undefined;font-family:Klint, sans-serif;font-size:calc(3.98rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.2;        text-align: start}body.print .sc-summary,.sc-summary{color: #FFFFFF; caret-color: #FFFFFF;        text-shadow: undefined;font-family:'Noto Serif', serif;font-size:calc(1.92rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;        text-align: start}.sc-byline{color: #FFFFFF; caret-color: #FFFFFF;        text-shadow: undefined;margin-bottom:0}.sc-byline,body.print .sc-byline,body.print .sc-published-date{font-family:'Noto Serif', serif;font-size:calc(1.33rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.65;}.sc-title::-webkit-input-placeholder{color:rgba(255,255,255,0.5)}.sc-title:-moz-placeholder{color:rgba(255,255,255,0.5)}.sc-title::-moz-placeholder{color:rgba(255,255,255,0.5)}.sc-title:-ms-input-placeholder{color:rgba(255,255,255,0.5)}.sc-title::-ms-input-placeholder{color:rgba(255,255,255,0.5)}.sc-title::placeholder{color:rgba(255,255,255,0.5)}.sc-summary::-webkit-input-placeholder,.sc-byline::-webkit-input-placeholder{color:rgba(255,255,255,0.5)}.sc-summary:-moz-placeholder,.sc-byline:-moz-placeholder{color:rgba(255,255,255,0.5)}.sc-summary::-moz-placeholder,.sc-byline::-moz-placeholder{color:rgba(255,255,255,0.5)}.sc-summary:-ms-input-placeholder,.sc-byline:-ms-input-placeholder{color:rgba(255,255,255,0.5)}.sc-summary::-ms-input-placeholder,.sc-byline::-ms-input-placeholder{color:rgba(255,255,255,0.5)}.sc-summary::placeholder,.sc-byline::placeholder{color:rgba(255,255,255,0.5)}@media(min-width:700px){.sc-title{font-family:Klint, sans-serif;font-size:calc(4.77rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.2;          text-align: start}.sc-summary{font-family:'Noto Serif', serif;font-size:calc(2.30rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.4;          text-align: start}.sc-byline{font-family:'Noto Serif', serif;font-size:calc(1.6rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.65;}}@media(min-width:960px){.sc-title{font-family:Klint, sans-serif;font-size:calc(5.73rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.2;          text-align: start}.sc-summary{font-family:'Noto Serif', serif;font-size:calc(2.76rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.4;          text-align: start}.sc-summary.inline.is-viewer{width:60%}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .content-container.jsx-1409252676{padding:0 0.8rem;max-width:1280px;margin:0 auto;width:100%}@media(min-width:700px){.content-container.jsx-1409252676{padding:0 0.8rem}}@media(min-width:960px){.content-container.jsx-1409252676{padding:0 8rem}}@media(min-width:1280px){.content-container.jsx-1409252676{padding:0 8rem}}body.basic-print .content-container.jsx-1409252676{padding:0}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .cover-text-content.jsx-2765741662{display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex;margin:2.4rem 0 3.2rem}.inner-container.jsx-2765741662{margin:auto 0;-webkit-box-flex:1;-webkit-flex:1 1 auto;-moz-box-flex:1;-ms-flex:1 1 auto;flex:1 1 auto;width:100%}@media(min-width:960px){.cover-text-content.jsx-2765741662{height:100%;overflow:auto;-webkit-overflow-scrolling:touch;margin:auto 0}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        @-webkit-keyframes line{0%{opacity:1;-webkit-transform:translatey(-36px);transform:translatey(-36px)}50%{opacity:1;-webkit-transform:translatey(0px);transform:translatey(0px)}100%{opacity:0;-webkit-transform:translatey(0px);transform:translatey(0px)}}@-moz-keyframes line{0%{opacity:1;-moz-transform:translatey(-36px);transform:translatey(-36px)}50%{opacity:1;-moz-transform:translatey(0px);transform:translatey(0px)}100%{opacity:0;-moz-transform:translatey(0px);transform:translatey(0px)}}@-o-keyframes line{0%{opacity:1;-o-transform:translatey(-36px);transform:translatey(-36px)}50%{opacity:1;-o-transform:translatey(0px);transform:translatey(0px)}100%{opacity:0;-o-transform:translatey(0px);transform:translatey(0px)}}@keyframes line{0%{opacity:1;-webkit-transform:translatey(-36px);-moz-transform:translatey(-36px);-o-transform:translatey(-36px);transform:translatey(-36px)}50%{opacity:1;-webkit-transform:translatey(0px);-moz-transform:translatey(0px);-o-transform:translatey(0px);transform:translatey(0px)}100%{opacity:0;-webkit-transform:translatey(0px);-moz-transform:translatey(0px);-o-transform:translatey(0px);transform:translatey(0px)}}.icon-animating-arrow>svg>path{-webkit-animation:line 2s infinite;-moz-animation:line 2s infinite;-o-animation:line 2s infinite;animation:line 2s infinite}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        span.jsx-665419156{display:inline-block;vertical-align:middle;line-height:0}svg.jsx-665419156{width:auto;height:4rem;fill:#A9B4B3}html[lang="ar"] .ar-flip.jsx-665419156{-webkit-transform:scale(-1,1);-moz-transform:scale(-1,1);-ms-transform:scale(-1,1);-o-transform:scale(-1,1);transform:scale(-1,1)}html[dir='rtl'] .rtl-flip.jsx-665419156{-webkit-transform:scale(-1,1);-moz-transform:scale(-1,1);-ms-transform:scale(-1,1);-o-transform:scale(-1,1);transform:scale(-1,1)}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        body.basic-print .side-cover-title-panel.jsx-3757038306,.side-cover-title-panel.jsx-3757038306{display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-webkit-flex-direction:column;-moz-box-orient:vertical;-moz-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-box-pack:center;-webkit-justify-content:center;-moz-box-pack:center;-ms-flex-pack:center;justify-content:center;position:relative;z-index:1;-webkit-box-ordinal-group:2;-webkit-order:1;-moz-box-ordinal-group:2;-ms-flex-order:1;order:1;margin:-6.4rem 0.8rem 0;height:auto}body.print .side-cover-title-panel.jsx-3757038306,.side-cover-title-panel.jsx-3757038306{background:#00008F}.fill-parent.jsx-3757038306{width:50%;-webkit-box-ordinal-group:1;-webkit-order:1;-moz-box-ordinal-group:1;-ms-flex-order:1;order:1;margin:0;height:100%;top:0}body.basic-print .side-cover-title-panel.jsx-3757038306{text-align:center;width:auto}body.print .side-cover-title-panel.jsx-3757038306{background-color:#FFFFFF}body.print .side-cover-title-panel.jsx-3757038306 .sc-title,body.print .side-cover-title-panel.jsx-3757038306 .sc-summary,body.print .side-cover-title-panel.jsx-3757038306 .sc-byline,body.print .side-cover-title-panel.jsx-3757038306 .sc-published-date{color:#001C1B}.icon-container.jsx-3757038306,body.basic-print .icon-container.jsx-3757038306{position:absolute;bottom:2.4rem;visibility:hidden}html:not([dir='rtl']) .icon-container.panel-position-start.jsx-3757038306,html[dir='rtl'] .icon-container.panel-position-end.jsx-3757038306{left:2.4rem}html[dir='rtl'] .icon-container.panel-position-start.jsx-3757038306,html:not([dir='rtl']) .icon-container.panel-position-end.jsx-3757038306{right:2.4rem}@media(min-width:960px){.side-cover-title-panel.jsx-3757038306{width:50%;-webkit-box-ordinal-group:1;-webkit-order:1;-moz-box-ordinal-group:1;-ms-flex-order:1;order:1;margin:0;height:100%;top:0}.icon-container.jsx-3757038306{visibility:visible}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        img.jsx-2209826791{max-width:100%;height:auto}.hidden.jsx-2209826791{visibility:hidden}.placeholder.jsx-2209826791,.loading.jsx-2209826791{opacity:0;-webkit-filter:blur(20px);filter:blur(20px)}.placeholder-loaded.jsx-2209826791{opacity:1;-webkit-transition:opacity 500ms;-moz-transition:opacity 500ms;-o-transition:opacity 500ms;transition:opacity 500ms}.loaded.jsx-2209826791{opacity:1;-webkit-filter:blur(.1px);filter:blur(.1px);-webkit-transition:opacity 500ms,-webkit-filter 500ms;-moz-transition:opacity 500ms,filter 500ms;-o-transition:opacity 500ms,filter 500ms;transition:opacity 500ms,-webkit-filter 500ms;transition:opacity 500ms,filter 500ms}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .inner-container.jsx-3988629021{width:100%;height:100%}.background-image.jsx-3988629021{-webkit-background-size:cover;-moz-background-size:cover;-o-background-size:cover;background-size:cover;background-image:url(https://axaxl-gis.cloud.esriuk.com/portal/sharing/rest/content/items/67450b3900324f8595d01d432864853e/resources/WgL_BJhAjuyXFOOTwlnTq.gif?token=lwaCC7VkgD4F6tHBhEyuE1EQDJR2pnv6A2TFxNiieYZvmIaeR-WTcATWccwiI5-3vPowXKJ6buLZgpY3FW2oA3hfw4jC3DALF183unG9qgzO-4qChYmjlA6gEQwyGyyKSPdsh_5_FTOe4ZOKUCAsrXysuQd1AYK_XDK87Zwt4lvzW8Me9LJD3W6pvJmHI4UxHhOQUfk5typmMjql3CyzFbr1DyBus66o5hJ6RMYbTA0.)}.image-container.jsx-3988629021{text-align:center;overflow:hidden}.inner-container.blur.jsx-3988629021{-webkit-backdrop-filter:blur(100px);backdrop-filter:blur(100px)}@media(min-width:576px){.image-container.height-constrained.jsx-3988629021{height:100%}}.image-container.fill-parent.jsx-3988629021{height:100%;width:100%}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .image.jsx-3050655729{height:100%;width:100%}@media(min-width:576px){.image.is-full-view.jsx-3050655729{-o-object-fit:contain;object-fit:contain}}video.image.jsx-3050655729:not(.is-cropped,.is-fit){-o-object-fit:contain;object-fit:contain;max-width:100%;height:auto}.image.is-cropped.jsx-3050655729:not(.is-fit){-o-object-fit:cover;object-fit:cover;-o-object-position:50% 50%;object-position:50% 50%}.image.is-cropped.is-fit.jsx-3050655729{-o-object-fit:contain;object-fit:contain;background-color:undefined}.image.is-fit.is-expanded.jsx-3050655729{background-color:unset}body.basic-print .image.jsx-3050655729{max-height:-webkit-calc(        10in - calc(3rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1))      );max-height:-moz-calc(        10in - calc(3rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1))      );max-height:calc(        10in - calc(3rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1))      );-o-object-fit:contain;object-fit:contain}body.print .image.jsx-3050655729{;}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .image-container.is-fit.custom-styles.jsx-514357399{background-color:undefined}.image-container.custom-styles.jsx-514357399{padding: 0;}@media(min-width:700px){.image-container.custom-styles.jsx-514357399{padding: 0;}}@media(min-width:960px){.image-container.custom-styles.jsx-514357399{padding: 0;}}@media(min-width:1280px){.image-container.custom-styles.jsx-514357399{padding: 0;}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .icon-information.jsx-2846364292{--spacing:2.4rem;font-family:'Noto Serif', serif;font-size:calc(1.33rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;;background-color:#00008F!important;border:1px solid #0a0aff;z-index:3;position:absolute;top:var(--spacing);left:var(--spacing);line-height:0}.icon-information.jsx-2846364292 .icon{font-size:unset;font-weight:unset;display:block}.icon-information.jsx-2846364292 button.popover-target::after{--padding-for-click:-0.9rem;content:"";left:var(--padding-for-click);right:var(--padding-for-click);bottom:var(--padding-for-click);top:var(--padding-for-click);position:absolute}html[dir='rtl'] .icon-information.jsx-2846364292{right:var(--spacing);left:unset}.icon-information.should-flip.jsx-2846364292{right:var(--spacing);left:unset}html[dir='rtl'] .icon-information.should-flip.jsx-2846364292{left:var(--spacing);right:unset}.icon-information.jsx-2846364292 .popover-container{box-shadow:0px 9px 12px 1px rgba(0, 0, 0, 0.1), 0px 3px 16px 2px rgba(0, 0, 0, 0.05), 0px 5px 6px -3px rgba(0, 0, 0, 0.03);}.icon-information.jsx-2846364292 .popover-container a{color:#ff4e56}.icon-information.jsx-2846364292,.icon-information.jsx-2846364292 .popover-container{background-color:#00008F;border:1px solid #0a0aff}.icon-information.jsx-2846364292 .icon,.icon-information.jsx-2846364292 .popover-container{color:#FFFFFF}@media(max-width:960px){.icon-information.jsx-2846364292{--spacing:1.6rem}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .media-wrapper.jsx-1656282388{position:relative}.media-wrapper.fill-parent.jsx-1656282388{height:100%;width:100%}.media-wrapper.fill-parent.with-caption.jsx-1656282388{display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:100%;-webkit-align-content:center;-ms-flex-line-pack:center;align-content:center}.media-wrapper.fill-parent.with-scrollable-caption.jsx-1656282388{grid-template-rows:-webkit-max-content auto;grid-template-rows:max-content auto}.media-wrapper-children.jsx-1656282388{width:100%;margin:0 auto;position:relative}.media-wrapper-children.remove-line-height.jsx-1656282388{line-height:0}.media-wrapper-children.fill-parent.jsx-1656282388{height:100%}body.print .media-wrapper-children.jsx-1656282388{-webkit-box-shadow:inset 0 0 2px #d4d4d4;-moz-box-shadow:inset 0 0 2px #d4d4d4;box-shadow:inset 0 0 2px #d4d4d4}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .media-panel.jsx-73225064{background-color:#00008F}.media-panel.jsx-73225064:not(.background){-webkit-box-flex:1;-webkit-flex:1 1 auto;-moz-box-flex:1;-ms-flex:1 1 auto;flex:1 1 auto;height:100%;position:relative}.media-panel.background.jsx-73225064{position:absolute;top:0;left:0;right:0;bottom:0}body.print .media-panel.jsx-73225064{background-color:#FFFFFF}.background-color.jsx-73225064{background-color:;height:100%;width:100%}.mask.jsx-73225064{--gradient-position:to top;background-image:-webkit-linear-gradient(var(--gradient-position),rgba(0,0,0,0.5) 25%,rgba(0,0,0,0.05) 100%);background-image:-moz-linear-gradient(var(--gradient-position),rgba(0,0,0,0.5) 25%,rgba(0,0,0,0.05) 100%);background-image:-o-linear-gradient(var(--gradient-position),rgba(0,0,0,0.5) 25%,rgba(0,0,0,0.05) 100%);background-image:linear-gradient(var(--gradient-position),rgba(0,0,0,0.5) 25%,rgba(0,0,0,0.05) 100%);position:absolute;top:0;left:0;right:0;bottom:0;z-index:1}@media(min-height:1025px){.mask.jsx-73225064{background-image:-webkit-linear-gradient(var(--gradient-position),rgba(0,0,0,0.4) 15%,rgba(0,0,0,0) 60%);background-image:-moz-linear-gradient(var(--gradient-position),rgba(0,0,0,0.4) 15%,rgba(0,0,0,0) 60%);background-image:-o-linear-gradient(var(--gradient-position),rgba(0,0,0,0.4) 15%,rgba(0,0,0,0) 60%);background-image:linear-gradient(var(--gradient-position),rgba(0,0,0,0.4) 15%,rgba(0,0,0,0) 60%)}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .side-cover-media-panel.jsx-1805386510{position:relative;height:-webkit-calc(            0.5 * (100vh - 6.4rem)          );height:-moz-calc(            0.5 * (100vh - 6.4rem)          );height:calc(            0.5 * (100vh - 6.4rem)          )}.fill-parent.jsx-1805386510{-webkit-box-flex:1;-webkit-flex:1 1 auto;-moz-box-flex:1;-ms-flex:1 1 auto;flex:1 1 auto;width:50%;height:100%}body.basic-print .side-cover-media-panel.jsx-1805386510{height:-webkit-calc(10in / 3);height:-moz-calc(10in / 3);height:calc(10in / 3);width:auto;-webkit-box-flex:0;-webkit-flex:0;-moz-box-flex:0;-ms-flex:0;flex:0}@media(min-width:960px){.side-cover-media-panel.jsx-1805386510{-webkit-box-flex:1;-webkit-flex:1 1 auto;-moz-box-flex:1;-ms-flex:1 1 auto;flex:1 1 auto;width:50%;height:100%}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        body.basic-print .side-cover-container.jsx-3849063637,.side-cover-container.jsx-3849063637{display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-webkit-flex-direction:column;-moz-box-orient:vertical;-moz-box-direction:normal;-ms-flex-direction:column;flex-direction:column;height:auto;min-height:0}.fill-parent.jsx-3849063637{min-height:unset;height:100%;-webkit-box-orient:horizontal;-webkit-box-direction:normal;-webkit-flex-direction:row;-moz-box-orient:horizontal;-moz-box-direction:normal;-ms-flex-direction:row;flex-direction:row}@media(min-width:960px){.side-cover-container.jsx-3849063637{display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex;-webkit-box-orient:horizontal;-webkit-box-direction:normal;-webkit-flex-direction:row;-moz-box-orient:horizontal;-moz-box-direction:normal;-ms-flex-direction:row;flex-direction:row;min-height:80rem;height:-webkit-calc(100vh - 6.4rem);height:-moz-calc(100vh - 6.4rem);height:calc(100vh - 6.4rem)}.fill-parent.jsx-3849063637{min-height:unset;height:100%}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .layout-wrapper.jsx-3509610634{--small-and-print-margin-top:0rem;--small-and-print-margin-bottom:0rem;margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom);break-inside: avoid;            clear: both}.layout-wrapper.text-cursor.jsx-3509610634{cursor:text}@media(min-width:700px){.layout-wrapper.jsx-3509610634{margin-top:0rem;margin-bottom:0rem}}@media(min-width:960px){.layout-wrapper.jsx-3509610634{margin-top:0rem;margin-bottom:0rem}}body.basic-print .layout-wrapper.jsx-3509610634{margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom)}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .heading.jsx-830050296{--font-weight-bold:700;--font-style-italic:italic}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        h2.jsx-1477146942,h3.jsx-1477146942,h4.jsx-1477146942{color: #FFFFFF; caret-color: #FFFFFF;}h2.jsx-1477146942{font-family:Klint, sans-serif;font-size:calc(3.98rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.2;}h2.briefing.jsx-1477146942,body.print h2.briefing.jsx-1477146942{font-family:Klint, sans-serif;font-size:calc(3.98rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.2;}h2.frame.jsx-1477146942{font-family:Klint, sans-serif;font-size:calc(1.92rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.65;}h3.jsx-1477146942{font-family:Klint, sans-serif;font-size:calc(2.76rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.4;}h3.briefing.jsx-1477146942,body.print h3.briefing.jsx-1477146942{font-family:Klint, sans-serif;font-size:calc(3.31rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.4;}h3.frame.jsx-1477146942{font-family:Klint, sans-serif;font-size:calc(1.6rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.65;}h4.jsx-1477146942{font-family:Klint, sans-serif;font-size:calc(1.92rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.65;}h4.briefing.jsx-1477146942,body.print h4.briefing.jsx-1477146942{font-family:Klint, sans-serif;font-size:calc(2.76rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.4;}h4.frame.jsx-1477146942{font-family:Klint, sans-serif;font-size:calc(1.6rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.65;}.heading.jsx-1477146942,.heading.jsx-1477146942 .placeholder{text-align:start;white-space:pre-wrap}h2.responsive.jsx-1477146942,h2.responsive.jsx-1477146942 .placeholder,body.basic-print h2.jsx-1477146942{font-family:Klint, sans-serif;font-size:calc(2.30rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.4;}h3.responsive.jsx-1477146942,h3.responsive.jsx-1477146942 .placeholder,body.basic-print h3.jsx-1477146942{font-family:Klint, sans-serif;font-size:calc(1.92rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.65;}h4.responsive.jsx-1477146942,h4.responsive.jsx-1477146942 .placeholder,body.basic-print h4.jsx-1477146942{font-family:Klint, sans-serif;font-size:calc(1.6rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.65;}body.print .heading.jsx-1477146942{color:#001C1B}@media screen and (min-width:700px){h2.responsive.jsx-1477146942,h2.responsive.jsx-1477146942 .placeholder{font-family:Klint, sans-serif;font-size:calc(3.31rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.4;}h3.responsive.jsx-1477146942,h3.responsive.jsx-1477146942 .placeholder{font-family:Klint, sans-serif;font-size:calc(2.30rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.4;}h4.responsive.jsx-1477146942,h4.responsive.jsx-1477146942 .placeholder{font-family:Klint, sans-serif;font-size:calc(1.92rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.65;}}@media screen and (min-width:960px){h2.responsive.jsx-1477146942,h2.responsive.jsx-1477146942 .placeholder{font-family:Klint, sans-serif;font-size:calc(3.98rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.2;}h3.responsive.jsx-1477146942,h3.responsive.jsx-1477146942 .placeholder{font-family:Klint, sans-serif;font-size:calc(2.76rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.4;}h4.responsive.jsx-1477146942,h4.responsive.jsx-1477146942 .placeholder{font-family:Klint, sans-serif;font-size:calc(1.92rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.65;}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .text-viewer.jsx-3483947070{white-space:pre-wrap;overflow-wrap: break-word;}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .grid-item-lite.jsx-2504587240{--grid-gap-width:0.8rem;--grid-edges:calc(1.6rem * 2);--total-grid-width:calc(100% - var(--grid-edges));--number-of-possible-columns:6;--number-of-columns:6;--number-of-leftover-columns:calc(            var(--number-of-possible-columns) - var(--number-of-columns)          );width:-webkit-calc(var(--total-grid-width)*(var(--number-of-columns)/var(--number-of-possible-columns)) - (var(--number-of-leftover-columns)/var(--number-of-possible-columns))*var(--grid-gap-width));width:-moz-calc(var(--total-grid-width)*(var(--number-of-columns)/var(--number-of-possible-columns)) - (var(--number-of-leftover-columns)/var(--number-of-possible-columns))*var(--grid-gap-width));width:calc(var(--total-grid-width)*(var(--number-of-columns)/var(--number-of-possible-columns)) - (var(--number-of-leftover-columns)/var(--number-of-possible-columns))*var(--grid-gap-width));-webkit-margin-start:auto;-moz-margin-start:auto;margin-inline-start:auto;-webkit-margin-end:auto;-moz-margin-end:auto;margin-inline-end:auto;position:relative}.grid-item-lite.full-width.jsx-2504587240{width:100%;max-width:none}@media(min-width:700px){.grid-item-lite.jsx-2504587240{--number-of-columns:12;--number-of-possible-columns:12;--grid-gap-width:0.8rem}}@media(min-width:960px){.grid-item-lite.jsx-2504587240{--number-of-columns:8;--number-of-possible-columns:12;--grid-gap-width:1.6rem}#storymaps-root.inline-story .grid-item-lite.jsx-2504587240{--number-of-columns:12}}@media(min-width:1280px){.grid-item-lite.jsx-2504587240{--total-grid-width:calc(              min(100% - var(--grid-edges), 1280px - var(--grid-edges))            )}}body.basic-print .grid-item-lite.jsx-2504587240{--grid-edges:0px;--number-of-possible-columns:12;--grid-gap-width:0.8rem;--number-of-columns:8}body.basic-print .grid-item-lite.full-width.jsx-2504587240{max-width:none}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .layout-wrapper.jsx-1142427656{--small-and-print-margin-top:1.6rem;--small-and-print-margin-bottom:0.4rem;margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom);            clear: none}.layout-wrapper.text-cursor.jsx-1142427656{cursor:text}@media(min-width:700px){.layout-wrapper.jsx-1142427656{margin-top:1.6rem;margin-bottom:0.8rem}}@media(min-width:960px){.layout-wrapper.jsx-1142427656{margin-top:1.6rem;margin-bottom:0.8rem}}body.basic-print .layout-wrapper.jsx-1142427656{margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom)}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        p.jsx-1783560110{--font-weight-bold:700;--font-style-italic:italic}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        p.jsx-1038466964{color: #FFFFFF; caret-color: #FFFFFF;          font-weight: 400;white-space:pre-wrap;text-align:start}p.large.jsx-1038466964,p.large.jsx-1038466964 .placeholder,body.basic-print p.large.jsx-1038466964{font-family:'Noto Serif', serif;font-size:calc(2.30rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.4;}body.basic-print p.jsx-1038466964{font-family:'Noto Serif', serif;font-size:calc(1.6rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}body.print p.jsx-1038466964{color:#001C1B}body.basic-print p.block-caption.jsx-1038466964{font-family:'Noto Serif', serif;font-size:calc(1.33rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}p.jsx-1038466964,p.jsx-1038466964 .placeholder{font-family:'Noto Serif', serif;font-size:calc(1.6rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}p.block-caption.jsx-1038466964,p.block-caption.jsx-1038466964 .placeholder{font-family:'Noto Serif', serif;font-size:calc(1.33rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}p.briefing.large.jsx-1038466964,body.print p.briefing.large.jsx-1038466964,p.briefing.large.jsx-1038466964 .placeholder{font-family:'Noto Serif', serif;font-size:calc(2.76rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.4;}p.briefing.medium.jsx-1038466964,body.print p.briefing.medium.jsx-1038466964,p.briefing.medium.jsx-1038466964 .placeholder{font-family:'Noto Serif', serif;font-size:calc(2.30rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.4;}p.briefing.small.jsx-1038466964,body.print p.briefing.small.jsx-1038466964,p.briefing.small.jsx-1038466964 .placeholder{font-family:'Noto Serif', serif;font-size:calc(1.92rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}@media screen and (min-width:700px){p.responsive.jsx-1038466964,p.responsive.jsx-1038466964 .placeholder,body.basic-print p.responsive.jsx-1038466964{font-family:'Noto Serif', serif;font-size:calc(1.92rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}p.block-caption.responsive.jsx-1038466964,p.block-caption.responsive.jsx-1038466964 .placeholder{font-family:'Noto Serif', serif;font-size:calc(1.6rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}p.responsive.large.jsx-1038466964,p.responsive.large.jsx-1038466964 .placeholder,body.basic-print p.responsive.large.jsx-1038466964{font-family:'Noto Serif', serif;font-size:calc(2.76rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.4;}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .layout-wrapper.jsx-1471472552{--small-and-print-margin-top:0.4rem;--small-and-print-margin-bottom:1.6rem;margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom);            clear: none}.layout-wrapper.text-cursor.jsx-1471472552{cursor:text}@media(min-width:700px){.layout-wrapper.jsx-1471472552{margin-top:0.8rem;margin-bottom:1.6rem}}@media(min-width:960px){.layout-wrapper.jsx-1471472552{margin-top:0.8rem;margin-bottom:1.6rem}}body.basic-print .layout-wrapper.jsx-1471472552{margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom)}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .separator-wrapper.jsx-4047807227{display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex;-webkit-box-orient:horizontal;-webkit-box-direction:normal;-webkit-flex-direction:row;-moz-box-orient:horizontal;-moz-box-direction:normal;-ms-flex-direction:row;flex-direction:row;-webkit-box-pack:center;-webkit-justify-content:center;-moz-box-pack:center;-ms-flex-pack:center;justify-content:center;-webkit-box-flex:1;-webkit-flex:1;-moz-box-flex:1;-ms-flex:1;flex:1}html[dir='rtl'] .separator-wrapper.jsx-4047807227{-webkit-box-orient:horizontal;-webkit-box-direction:reverse;-webkit-flex-direction:row-reverse;-moz-box-orient:horizontal;-moz-box-direction:reverse;-ms-flex-direction:row-reverse;flex-direction:row-reverse}.separator.jsx-4047807227{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box;border:none;width:100%;margin:0}.line-single.jsx-4047807227{width:100%;display:block;height:calc(0.1rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));background-color:#ff4e56}.line-double.jsx-4047807227{width:100%;padding-top:calc(0.4rem * var(--aspect-ratio-canvas-font-scale, 1));border-top:calc(0.4rem * var(--aspect-ratio-canvas-font-scale, 1)) solid #ff4e56;border-bottom:calc(0.2rem * var(--aspect-ratio-canvas-font-scale, 1)) solid #ff4e56}.diamonds-triple.jsx-4047807227{--color:#ff4e56;--size:calc(0.8rem * var(--aspect-ratio-canvas-font-scale, 1));--offset:calc(1.75 * var(--size));--negOffset:calc(-1 * var(--offset));height:var(--size);width:var(--size);-webkit-transform:rotate(45deg);-moz-transform:rotate(45deg);-ms-transform:rotate(45deg);-o-transform:rotate(45deg);transform:rotate(45deg);background-color:var(--color);-webkit-box-shadow:var(--negOffset)var(--offset)0 0 var(--color),var(--offset)var(--negOffset)0 0 var(--color);-moz-box-shadow:var(--negOffset)var(--offset)0 0 var(--color),var(--offset)var(--negOffset)0 0 var(--color);box-shadow:var(--negOffset)var(--offset)0 0 var(--color),var(--offset)var(--negOffset)0 0 var(--color);margin:0 -webkit-calc(var(--offset) + var(--size));margin:0 -moz-calc(var(--offset) + var(--size));margin:0 calc(var(--offset) + var(--size))}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .layout-wrapper.jsx-2603506410{--small-and-print-margin-top:1.6rem;--small-and-print-margin-bottom:1.6rem;margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom);break-inside: avoid;            clear: both}.layout-wrapper.text-cursor.jsx-2603506410{cursor:text}@media(min-width:700px){.layout-wrapper.jsx-2603506410{margin-top:3.2rem;margin-bottom:3.2rem}}@media(min-width:960px){.layout-wrapper.jsx-2603506410{margin-top:3.2rem;margin-bottom:3.2rem}}body.basic-print .layout-wrapper.jsx-2603506410{margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom)}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .layout-wrapper.jsx-1546074281{--small-and-print-margin-top:2.4rem;--small-and-print-margin-bottom:0.4rem;margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom);            clear: none}.layout-wrapper.text-cursor.jsx-1546074281{cursor:text}@media(min-width:700px){.layout-wrapper.jsx-1546074281{margin-top:3.2rem;margin-bottom:0.8rem}}@media(min-width:960px){.layout-wrapper.jsx-1546074281{margin-top:3.2rem;margin-bottom:0.8rem}}body.basic-print .layout-wrapper.jsx-1546074281{margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom)}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .video-container.jsx-2097380653{text-align:center}.inline-video.jsx-2097380653{max-height:-webkit-calc((100vh - 6.4rem) * 0.91);max-height:-moz-calc((100vh - 6.4rem) * 0.91);max-height:calc((100vh - 6.4rem) * 0.91)}.video-container.fill-parent.jsx-2097380653{height:100%;width:100%}.blur-video.jsx-2097380653{-webkit-filter:blur(10px);filter:blur(10px)}.video.is-background.is-fit.jsx-2097380653{-o-object-fit:contain;object-fit:contain;background-color:undefined}.video.is-background.jsx-2097380653:not(.is-fit){-o-object-fit:cover;object-fit:cover;-o-object-position:50% 50%;object-position:50% 50%}.video.custom-fit.jsx-2097380653{width:unset;max-width:100%;max-height: calc(100vh - 6.4rem - (2 * 100%));}@media(min-width:700px){.video.custom-fit.jsx-2097380653{max-height: calc(100vh - 6.4rem - (2 * 100%));}}@media(min-width:960px){.video.custom-fit.jsx-2097380653{max-height: calc(100vh - 6.4rem - (2 * 100%));}}@media(min-width:1280px){.video.custom-fit.jsx-2097380653{max-height: calc(100vh - 6.4rem - (2 * 100%));}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .video.jsx-eb988bfaa7cc9e3{height:100%;width:100%;-o-object-fit:cover;object-fit:cover;-webkit-border-radius:1px;-moz-border-radius:1px;border-radius:1px;background:transparent;outline:none}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .video-container.is-fit.custom-styles.jsx-3833509269{background-color:undefined}.video-container.custom-styles.jsx-3833509269{padding: 0;}@media(min-width:700px){.video-container.custom-styles.jsx-3833509269{padding: 0;}}@media(min-width:960px){.video-container.custom-styles.jsx-3833509269{padding: 0;}}@media(min-width:1280px){.video-container.custom-styles.jsx-3833509269{padding: 0;}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        span.jsx-1641539686{color:#ffffff}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .caption.jsx-2202166192{text-wrap:balance;margin-top:0.8rem;text-align:center;position:relative;overflow-wrap: break-word;          white-space: pre-wrap;color:#e6e6e6}.caption.with-line-clamp.jsx-2202166192{margin:0.8rem 1.6rem}.caption.jsx-2202166192,.caption.jsx-2202166192 .placeholder{font-family:'Noto Serif', serif;font-size:calc(1.11rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}.content-container.full-width .caption.jsx-2202166192{padding:0 1.6rem}@media(min-width:700px){.caption.jsx-2202166192,.caption.jsx-2202166192 .placeholder{font-family:'Noto Serif', serif;font-size:calc(1.33rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}}@media(min-width:960px){.caption.jsx-2202166192,.caption.jsx-2202166192 .placeholder{font-family:'Noto Serif', serif;font-size:calc(1.6rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}}body.print .caption.jsx-2202166192{color:#001C1B}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .grid-item-lite.jsx-4156479466{--grid-gap-width:0.8rem;--grid-edges:calc(1.6rem * 2);--total-grid-width:calc(100% - var(--grid-edges));--number-of-possible-columns:6;--number-of-columns:6;--number-of-leftover-columns:calc(            var(--number-of-possible-columns) - var(--number-of-columns)          );width:-webkit-calc(var(--total-grid-width)*(var(--number-of-columns)/var(--number-of-possible-columns)) - (var(--number-of-leftover-columns)/var(--number-of-possible-columns))*var(--grid-gap-width));width:-moz-calc(var(--total-grid-width)*(var(--number-of-columns)/var(--number-of-possible-columns)) - (var(--number-of-leftover-columns)/var(--number-of-possible-columns))*var(--grid-gap-width));width:calc(var(--total-grid-width)*(var(--number-of-columns)/var(--number-of-possible-columns)) - (var(--number-of-leftover-columns)/var(--number-of-possible-columns))*var(--grid-gap-width));-webkit-margin-start:auto;-moz-margin-start:auto;margin-inline-start:auto;-webkit-margin-end:auto;-moz-margin-end:auto;margin-inline-end:auto;position:relative}.grid-item-lite.full-width.jsx-4156479466{width:100%;max-width:none}@media(min-width:700px){.grid-item-lite.jsx-4156479466{--number-of-columns:12;--number-of-possible-columns:12;--grid-gap-width:0.8rem}}@media(min-width:960px){.grid-item-lite.jsx-4156479466{--number-of-columns:12;--number-of-possible-columns:12;--grid-gap-width:1.6rem}#storymaps-root.inline-story .grid-item-lite.jsx-4156479466{--number-of-columns:12}}@media(min-width:1280px){.grid-item-lite.jsx-4156479466{--total-grid-width:calc(              min(100% - var(--grid-edges), 1280px - var(--grid-edges))            )}}body.basic-print .grid-item-lite.jsx-4156479466{--grid-edges:0px;--number-of-possible-columns:12;--grid-gap-width:0.8rem;--number-of-columns:10}body.basic-print .grid-item-lite.full-width.jsx-4156479466{max-width:none}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        span.jsx-501368823{color:#ffd252}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .button-builder.jsx-168337177,.button-viewer-container.jsx-168337177{text-align:start}.button-builder-text.jsx-168337177,.ghost-item.jsx-168337177,.button-viewer.jsx-168337177{border:2px solid transparent;text-align:center;color:#222222;background-color:#ff4e56;font-family:'Noto Serif', serif;font-size:calc(1.33rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.65;      border-radius: 0.4rem;min-width:7.6rem;-webkit-transition:border-radius.5s,background-color.2s,color.2s;-moz-transition:border-radius.5s,background-color.2s,color.2s;-o-transition:border-radius.5s,background-color.2s,color.2s;transition:border-radius.5s,background-color.2s,color.2s}.button-builder-text.jsx-168337177,.ghost-item.jsx-168337177,.button-viewer.jsx-168337177{padding:1.6rem;margin:0}@media(min-width:700px){.button-builder-text.jsx-168337177,.ghost-item.jsx-168337177,.button-viewer.jsx-168337177{font-family:'Noto Serif', serif;font-size:calc(1.6rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:700;font-style:normal;line-height:1.65;}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .button-viewer.jsx-1685969039{display:inline-block;text-decoration:none;white-space:pre}.button-viewer.jsx-1685969039:active{outline:none}.button-viewer.display-small.jsx-1685969039{display:inline-block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;          white-space: pre}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .layout-wrapper.jsx-478975946{--small-and-print-margin-top:0.8rem;--small-and-print-margin-bottom:0.8rem;margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom);break-inside: avoid;            clear: both}.layout-wrapper.text-cursor.jsx-478975946{cursor:text}@media(min-width:700px){.layout-wrapper.jsx-478975946{margin-top:1.6rem;margin-bottom:1.6rem}}@media(min-width:960px){.layout-wrapper.jsx-478975946{margin-top:1.6rem;margin-bottom:1.6rem}}body.basic-print .layout-wrapper.jsx-478975946{margin-top:var(--small-and-print-margin-top);margin-bottom:var(--small-and-print-margin-bottom)}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        strong.jsx-5eded4394ab87caf{font-weight:var(--font-weight-bold,700)}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .text-area.jsx-2325519447{white-space:pre-wrap;text-align:start}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .cell-content.jsx-1542743683{height:100%;color:#FFFFFF;overflow-wrap: break-word;word-break: break-word;          font-family:'Noto Serif', serif;font-size:calc(1.6rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}.cell-content.jsx-1542743683 p:empty::before,.cell-content.jsx-1542743683 p>*:empty::before{content:"\00A0"}@media(min-width:700px){.cell-content.jsx-1542743683{font-family:'Noto Serif', serif;font-size:calc(1.92rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));font-weight:400;font-style:normal;line-height:1.65;}}body.print td .cell-content.jsx-1542743683{color:inherit}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .viewer.jsx-2650547707{padding:calc(2.4rem * var(--aspect-ratio-canvas-font-scale, 1)) calc(1.6rem * var(--aspect-ratio-canvas-font-scale, 1))}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .cell.jsx-3734744487{max-width:calc(40rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1));-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box;position:relative;background-clip:padding-box;border:solid 1px #0a0aff;vertical-align:top}.cell.regular.jsx-3734744487{min-width:calc(16rem * var(--storymaps-spacing-scale, 1) * var(--aspect-ratio-canvas-font-scale, 1))}.cell.narrow.jsx-3734744487{min-width:calc(6.4rem * var(--aspect-ratio-canvas-font-scale, 1))}th.jsx-3734744487{text-align:start;background-color:#0000a3;font-weight:inherit}@media print{th.jsx-3734744487{background-color:unset}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        span.jsx-1f24ab0bc0e7a45f{font-size:0}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        a.jsx-4110514109{cursor:pointer}a.jsx-4110514109,a.jsx-4110514109:visited{color:inherit}.plain.jsx-4110514109{text-decoration:underline}.underline-dotted.jsx-4110514109,.underline-solid.jsx-4110514109{-webkit-text-decoration-color:#ff4e56;-moz-text-decoration-color:#ff4e56;text-decoration-color:#ff4e56}.underline-solid.jsx-4110514109{-webkit-text-decoration-style:solid;-moz-text-decoration-style:solid;text-decoration-style:solid;text-decoration-thickness:2px}.underline-dotted.jsx-4110514109{-webkit-text-decoration-style:dotted;-moz-text-decoration-style:dotted;text-decoration-style:dotted;text-decoration-thickness:2px}.filled.jsx-4110514109{text-decoration:none;background-color:#ff4e56;padding:0 0.4rem;-webkit-box-decoration-break:clone}.filled.jsx-4110514109,.filled.jsx-4110514109:visited{color: #000; caret-color: #000;}@media print{a.jsx-4110514109{-webkit-print-color-adjust:exact;color-adjust:exact}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .icon.jsx-3574162458{-webkit-margin-start:0.8rem;-moz-margin-start:0.8rem;margin-inline-start:0.8rem}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        table.jsx-1170645673{height:-webkit-max-content;height:-moz-max-content;height:max-content;margin:0 auto;border:solid 1px #0a0aff;border-collapse:collapse;font-variant-numeric:tabular-nums}table.jsx-1170645673 :is(thead,tbody,tr,td,th){height:100%}table.fill-parent.jsx-1170645673{width:100%}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        div.jsx-c43dc8bf9f73ed69{max-height:100%;overflow:auto}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .builder-wrapper.jsx-ed88a43c993a805a{padding:2.4rem 0 0 1.6rem}.table-media-wrapper.jsx-ed88a43c993a805a{display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-webkit-flex-direction:column;-moz-box-orient:vertical;-moz-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-box-pack:center;-webkit-justify-content:center;-moz-box-pack:center;-ms-flex-pack:center;justify-content:center}body.print div.table-media-wrapper.jsx-ed88a43c993a805a{-webkit-box-shadow:none;-moz-box-shadow:none;box-shadow:none}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .builder.jsx-4132560810{padding-top:3.2rem}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        body.basic-print .media-wrapper.jsx-776381998{max-height:none}.media-wrapper-children.jsx-776381998{padding-bottom:0;;;}@media(min-width:576px){.preserve-aspect-ratio.jsx-776381998{aspect-ratio:undefined;width:auto;max-width:100%}.media-wrapper-children.jsx-776381998{}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        .grid-item-lite.jsx-2389004380{--grid-gap-width:0.8rem;--grid-edges:calc(4rem * 2);--total-grid-width:calc(100% - var(--grid-edges));--number-of-possible-columns:6;--number-of-columns:6;--number-of-leftover-columns:calc(            var(--number-of-possible-columns) - var(--number-of-columns)          );width:-webkit-calc(var(--total-grid-width)*(var(--number-of-columns)/var(--number-of-possible-columns)) - (var(--number-of-leftover-columns)/var(--number-of-possible-columns))*var(--grid-gap-width));width:-moz-calc(var(--total-grid-width)*(var(--number-of-columns)/var(--number-of-possible-columns)) - (var(--number-of-leftover-columns)/var(--number-of-possible-columns))*var(--grid-gap-width));width:calc(var(--total-grid-width)*(var(--number-of-columns)/var(--number-of-possible-columns)) - (var(--number-of-leftover-columns)/var(--number-of-possible-columns))*var(--grid-gap-width));-webkit-margin-start:auto;-moz-margin-start:auto;margin-inline-start:auto;-webkit-margin-end:auto;-moz-margin-end:auto;margin-inline-end:auto;position:relative}.grid-item-lite.full-width.jsx-2389004380{width:100%;max-width:calc(100% - 4rem * 2)}@media(min-width:700px){.grid-item-lite.jsx-2389004380{--number-of-columns:12;--number-of-possible-columns:12;--grid-gap-width:0.8rem}}@media(min-width:960px){.grid-item-lite.jsx-2389004380{--number-of-columns:12;--number-of-possible-columns:12;--grid-gap-width:1.6rem}#storymaps-root.inline-story .grid-item-lite.jsx-2389004380{--number-of-columns:12}}@media(min-width:1280px){.grid-item-lite.jsx-2389004380{--total-grid-width:calc(              min(100% - var(--grid-edges), 1280px - var(--grid-edges))            )}}body.basic-print .grid-item-lite.jsx-2389004380{--grid-edges:0px;--number-of-possible-columns:12;--grid-gap-width:0.8rem;--number-of-columns:12}body.basic-print .grid-item-lite.full-width.jsx-2389004380{max-width:none}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        body.basic-print .media-wrapper.jsx-601706704{max-height:10in}.media-wrapper-children.jsx-601706704{padding-bottom:0;background-color: rgba(255,255,255,0.1);;}@media(min-width:576px){.preserve-aspect-ratio.jsx-601706704{aspect-ratio:1.7778;width:auto;max-width:100%}.media-wrapper-children.jsx-601706704{}}
+    </style>
+    <style type="text/css" data-styled-jsx="">
+        body.basic-print .media-wrapper.jsx-78119730{max-height:10in}.media-wrapper-children.jsx-78119730{padding-bottom:0;;;}@media(min-width:576px){.preserve-aspect-ratio.jsx-78119730{aspect-ratio:0;width:auto;max-width:100%}.media-wrapper-children.jsx-78119730{}}
+    </style>
+</head>
+
+<body class="">
+    <div id="__next">
+        <div id="storymaps-root" class="page-container jsx-1378200709">
+            <header role="banner" class="jsx-2856315549 viewer-header">
+                <div class="jsx-639998660 content-container">
+                    <div class="jsx-2856315549 content"><a class="button primary skip-link underline visually-hidden jsx-182104601 theme-styled jsx-4197127177" href="#ref-n-tsE9oP">Skip to content</a>
+                        <div class="jsx-3784573643 start-content"><img src="https://axaxl-gis.cloud.esriuk.com/portal/sharing/rest/content/items/b90437736a7c4dbebeecda55364ed0e5/resources/trLDf-togkZRXGvimtbFq.png?w=200&amp;token=lwaCC7VkgD4F6tHBhEyuE1EQDJR2pnv6A2TFxNiieYZvmIaeR-WTcATWccwiI5-3vPowXKJ6buLZgpY3FW2oA3hfw4jC3DALF183unG9qgzO-4qChYmjlA6gEQwyGyyKSPdsh_5_FTOe4ZOKUCAsrXysuQd1AYK_XDK87Zwt4lvzW8Me9LJD3W6pvJmHI4UxHhOQUfk5typmMjql3CyzFbr1DyBus66o5hJ6RMYbTA0."
+                            alt="Story logo" class="jsx-2894743052 ">
+                            <button aria-label="Return to top" class="jsx-3784573643 inherit"><span class="jsx-3910377929 story-title">Polaris V3</span></button>
+                        </div>
+                        <div class="jsx-1151236930 end-content">
+                            <div class="jsx-4159795719 header-actions-container"></div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <main class="jsx-1777666014 jsx-412516785 viewer-main story-container">
+                <div class="jsx-1780825482 preview-controls-container">
+                    <div class="jsx-138918538 preview-controls">
+                        <button class="button single-icon media-toolbar-button jsx-fdb33912e95ade24 icon-button jsx-284567818" data-testid="component.previewHeader.device.phone" aria-label="Preview on phone" aria-pressed="false" aria-labelledby=":r0:" id="component.previewHeader.device.phone"
+                        type="button">
+                            <div class="icon-wrapper jsx-284567818"><span class="jsx-202668538 icon"><svg viewBox="0 0 16 16" aria-hidden="true" class="jsx-202668538"><path d="M12 16a1 1 0 0 0 1-1V1a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1zM5 1h7v1H5zm0 2h7v9H5zm0 10h7v2H9v-1H8v1H5z" class="jsx-202668538"></path></svg></span></div>
+                        </button>
+                        <button class="button single-icon media-toolbar-button jsx-fdb33912e95ade24 icon-button jsx-284567818" data-testid="component.previewHeader.device.tablet" aria-label="Preview on tablet" aria-pressed="false" aria-labelledby=":r2:"
+                        id="component.previewHeader.device.tablet" type="button">
+                            <div class="icon-wrapper jsx-284567818"><span class="jsx-202668538 icon rtl-flip"><svg viewBox="0 0 16 16" aria-hidden="true" class="jsx-202668538"><path d="M15 14a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1H1a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1zm-.25-10a.25.25 0 0 1 .25.25v8.5a.25.25 0 0 1-.25.25H14V4zM13 4v9H4V4zM1 9h1V8H1V4.25A.25.25 0 0 1 1.25 4H3v9H1.25a.25.25 0 0 1-.25-.25z" class="jsx-202668538"></path></svg></span></div>
+                        </button>
+                        <button class="button single-icon media-toolbar-button jsx-fdb33912e95ade24 icon-button jsx-284567818" data-testid="component.previewHeader.device.desktop" aria-label="Preview on desktop" aria-pressed="false" aria-labelledby=":r4:"
+                        id="component.previewHeader.device.desktop" type="button">
+                            <div class="icon-wrapper jsx-284567818"><span class="jsx-202668538 icon"><svg viewBox="0 0 16 16" aria-hidden="true" class="jsx-202668538"><path d="M15.167 13a.834.834 0 0 0 .833-.834V1.834A.834.834 0 0 0 15.167 1H.833A.834.834 0 0 0 0 1.833v10.334A.834.834 0 0 0 .833 13H6v1H5v1h6v-1h-1v-1zM1 2h14v10H1zm8 12H7v-1h2z" class="jsx-202668538"></path></svg></span></div>
+                        </button>
+                        <button class="button single-icon media-toolbar-button jsx-fdb33912e95ade24 icon-button jsx-284567818" data-testid="component.previewHeader.device.full" aria-label="Preview full screen" aria-pressed="true" aria-labelledby=":r6:"
+                        id="component.previewHeader.device.full" type="button">
+                            <div class="icon-wrapper jsx-284567818"><span class="jsx-202668538 icon rtl-flip"><svg viewBox="0 0 16 16" aria-hidden="true" class="jsx-202668538"><path d="M0 1v14h16V1zm1 13V5h4v9zm14 0H6V5h9zm0-10h-1V3h-1v1H1V2h14z" class="jsx-202668538"></path></svg></span></div>
+                        </button>
+                        <div class="jsx-4069786655 divider"></div>
+                        <a class="button single-icon edit-link icon-button jsx-284567818" aria-label="Close preview" aria-labelledby=":r8:" href="/portal/apps/storymaps/stories/67450b3900324f8595d01d432864853e/edit">
+                            <div class="icon-wrapper jsx-284567818"><span class="jsx-202668538 icon"><svg viewBox="0 0 16 16" aria-hidden="true" class="jsx-202668538"><path d="M3.98 11.303L7.281 8 3.98 4.697l.707-.707L7.99 7.293l.01-.01.01.01 3.304-3.303.707.707L8.718 8l3.303 3.303-.707.707L8.01 8.707l-.01.01-.01-.01-3.304 3.303z" class="jsx-202668538"></path></svg></span></div>
+                        </a>
+                    </div>
+                </div>
+                <article data-blockid="n-Iix5xA" class="jsx-3003113446 story">
+                    <div data-blockid="n-tsE9oP" id="n-tsE9oP" class="jsx-3509610634 layout-wrapper drag-sentinel">
+                        <div class="jsx-3849063637 side-cover-container">
+                            <div class="jsx-3757038306 side-cover-title-panel">
+                                <div class="jsx-2765741662 cover-text-content">
+                                    <div class="jsx-2765741662 inner-container">
+                                        <div class="jsx-1409252676 content-container">
+                                            <h1 class="sc-title jsx-da8806f5db30298c jsx-9568c88d8b99fee3">Polaris V3</h1>
+                                            <p class="sc-summary is-viewer stacked jsx-306e7df84cad8529 jsx-9568c88d8b99fee3">Mapping Risks, Securing Futures.</p>
+                                            <div class="jsx-2177307917 sc-metadata">
+                                                <p class="sc-byline jsx-9568c88d8b99fee3">AXA XL Risk Consulting NAT CAT &amp; Geospatial Solutions</p>
+                                                <p class="jsx-2152060930 sc-published-date viewer">
+                                                    <time datetime="2025-10-28T12:41:38.698Z">28 October 2025</time>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="jsx-3757038306 icon-container panel-position-end"><span class="jsx-665419156 icon icon-animating-arrow"><svg viewBox="0 0 13 42" aria-hidden="true" class="jsx-665419156"><path d="M7 35.4h5.7l-6.3 6.3L0 35.4h6V0h1z" class="jsx-665419156 "></path></svg></span></div>
+                            </div>
+                            <div class="jsx-1805386510 side-cover-media-panel">
+                                <div class="jsx-73225064 media-panel">
+                                    <figure class="jsx-78119730 jsx-1656282388 media-wrapper fill-parent">
+                                        <div class="jsx-78119730 jsx-1656282388 media-wrapper-children fill-parent remove-line-height">
+                                            <div data-blockid="n-OzNFRu" class="jsx-3988629021 image-container fill-parent jsx-514357399">
+                                                <div class="jsx-3988629021 inner-container"><img alt="" loading="eager" id=":r28:" class="jsx-2209826791 image jsx-3050655729 is-cropped" width="768" height="432" src="blob:https://axaxl-gis.cloud.esriuk.com/070c8da0-dc2a-4308-987e-d48392c17379"></div>
+                                            </div>
+                                        </div>
+                                    </figure>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-BPxJGM" id="n-BPxJGM" class="jsx-1675749781 layout-wrapper navigation-bar  drag-sentinel">
+                        <nav data-blockid="n-BPxJGM" aria-label="Story headings navigation" class="jsx-2720400333 navigation-viewer">
+                            <div class="jsx-3614676126 bar-container">
+                                <button aria-label="Previous headings" class="jsx-1481384307 arrow left"><span class="jsx-242371647 icon icon-left"><svg viewBox="0 0 24 24" aria-hidden="true" class="jsx-242371647"><path d="M21 13H4.707l2.646 2.646-.707.707L2.793 12.5l3.853-3.854.707.707L4.707 12H21z" class="jsx-242371647"></path></svg></span></button>
+                                <ol
+                                class="jsx-3614676126 content">
+                                    <li class="jsx-3241989255 page-anchor-list-item"><a href="#n-kF8d0I" id="l-n-kF8d0I" class="jsx-3241989255 page-anchor-link" aria-current="true">Using the Application &amp; Map</a></li>
+                                    <li class="jsx-3241989255 page-anchor-list-item"><a href="#n-o5zjMp" id="l-n-o5zjMp" class="jsx-3241989255 page-anchor-link">How To View Data In Table View...</a></li>
+                                    <li class="jsx-3241989255 page-anchor-list-item"><a href="#n-jZnbv4" id="l-n-jZnbv4" class="jsx-3241989255 page-anchor-link">Single Location Query</a></li>
+                                    <li class="jsx-3241989255 page-anchor-list-item"><a href="#n-xiD8Li" id="l-n-xiD8Li" class="jsx-3241989255 page-anchor-link">Bulk Upload Locations</a></li>
+                                    <li class="jsx-3241989255 page-anchor-list-item"><a href="#n-6TjAlP" id="l-n-6TjAlP" class="jsx-3241989255 page-anchor-link">How do I upload an MOF?</a></li>
+                                    <li class="jsx-3241989255 page-anchor-list-item"><a href="#n-o3xYbT" id="l-n-o3xYbT" class="jsx-3241989255 page-anchor-link">How do I upload an Account?</a></li>
+                                    <li class="jsx-3241989255 page-anchor-list-item"><a href="#n-3CVarT" id="l-n-3CVarT" class="jsx-3241989255 page-anchor-link">Contact Us</a></li>
+                                    </ol>
+                                    <button aria-label="Next headings" class="jsx-1889170152 arrow right"><span class="jsx-242371647 icon icon-right"><svg viewBox="0 0 24 24" aria-hidden="true" class="jsx-242371647"><path d="M16.646 15.646L19.293 13H3v-1h16.293l-2.647-2.646.707-.707 3.854 3.853-3.854 3.854z" class="jsx-242371647"></path></svg></span></button>
+                            </div>
+                        </nav>
+                    </div>
+                    <div data-blockid="n-esBUUW" id="n-esBUUW" class="jsx-1142427656 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <h3 id=":r29:" data-testid="Heading" class="jsx-1477146942 heading responsive jsx-830050296">Introduction</h3></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-mAwATp" id="n-mAwATp" class="jsx-1471472552 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <p data-testid="Paragraph" class="jsx-1038466964 jsx-1783560110 medium responsive">Polaris, a web mapping application owned and developed by the Geospatial Solutions Team at AXA XL, aims to aid visual understanding of an individual account or location. Polaris harnesses data from multiple approved providers/vendors
+                                    to visualise and query historical &amp; modelled hazard risk. Users are also provided the options to upload their own locations and accounts data via geoprocessing tools. </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-xIgVDc" id="n-xIgVDc" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-4047807227 separator-wrapper">
+                                <hr class="jsx-4047807227 separator line-double">
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-kF8d0I" id="n-kF8d0I" class="jsx-1546074281 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <h2 id=":r2b:" data-testid="Heading" class="jsx-1477146942 heading responsive jsx-830050296">Using the Application &amp; Map</h2></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-hNH4C7" id="n-hNH4C7" class="jsx-1471472552 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <p data-testid="Paragraph" class="jsx-1038466964 jsx-1783560110 medium responsive">The application makes use of adhering to a single page layout and app components are organised into one of three vertical panels. The left pane consists of the map legend and feature layer lists, the centre panel contains
+                                    the map and the right panel includes all geoprocessing and querying tools. The video below demonstrates basic functionality of the application, such as finding and toggling layers on the map and using the search function.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-cOUwS9" id="n-cOUwS9" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-4156479466 grid-item-lite">
+                            <figure class="jsx-601706704 jsx-1656282388 media-wrapper fill-parent with-caption">
+                                <div class="jsx-601706704 jsx-1656282388 media-wrapper-children fill-parent remove-line-height">
+                                    <div role="application" class="jsx-2097380653 video-container jsx-3833509269">
+                                        <video controls="" disablepictureinpicture="" controlslist="nodownload noplaybackrate" data-blockid="n-cOUwS9" playsinline="" preload="metadata" class="jsx-2097380653 video inline-video jsx-eb988bfaa7cc9e3" poster="https://axaxl-gis.cloud.esriuk.com/portal/sharing/rest/content/items/67450b3900324f8595d01d432864853e/resources/_uvTn0IPNg_kPy8akT11b.jpeg?w=2927&amp;token=lwaCC7VkgD4F6tHBhEyuE1EQDJR2pnv6A2TFxNiieYZvmIaeR-WTcATWccwiI5-3vPowXKJ6buLZgpY3FW2oA3hfw4jC3DALF183unG9qgzO-4qChYmjlA6gEQwyGyyKSPdsh_5_FTOe4ZOKUCAsrXysuQd1AYK_XDK87Zwt4lvzW8Me9LJD3W6pvJmHI4UxHhOQUfk5typmMjql3CyzFbr1DyBus66o5hJ6RMYbTA0.">
+                                            <source src="https://axaxl-gis.cloud.esriuk.com/portal/sharing/rest/content/items/67450b3900324f8595d01d432864853e/resources/ico61SrkrD1VDCw50LjDB.mp4?token=lwaCC7VkgD4F6tHBhEyuE1EQDJR2pnv6A2TFxNiieYZvmIaeR-WTcATWccwiI5-3vPowXKJ6buLZgpY3FW2oA3hfw4jC3DALF183unG9qgzO-4qChYmjlA6gEQwyGyyKSPdsh_5_FTOe4ZOKUCAsrXysuQd1AYK_XDK87Zwt4lvzW8Me9LJD3W6pvJmHI4UxHhOQUfk5typmMjql3CyzFbr1DyBus66o5hJ6RMYbTA0."
+                                            type="video/mp4" class="jsx-2097380653">
+                                        </video>
+                                    </div>
+                                </div>
+                                <figcaption id="caption-:r2d:" class="jsx-2202166192 caption">
+                                    <p data-testid="TextInput" class="text-input"><span data-testid="CustomText-Color" class="jsx-1641539686">Basic Functions in Polaris</span></p>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <div data-blockid="n-sG2Iz6" id="n-sG2Iz6" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-4047807227 separator-wrapper">
+                                <hr class="jsx-4047807227 separator line-double">
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-o5zjMp" id="n-o5zjMp" class="jsx-1546074281 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <h2 id=":r2e:" data-testid="Heading" class="jsx-1477146942 heading responsive jsx-830050296">How To View Data In Table View?</h2></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-lFNweu" id="n-lFNweu" class="jsx-1471472552 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <p data-testid="Paragraph" class="jsx-1038466964 jsx-1783560110 medium responsive">All data that is visible on the map can be viewed in the attribute table, which by default is collapsed but can be extended by clicking the arrow button at the bottom of the map. To load a dataset into the table, select
+                                    the 3-dot menu beside the data layer you wish to view on the layer list, and click 'View in Attibute Table'. The video below details how to view outputs from the tools in Polaris in table view and how to filter the
+                                    view.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-xoRSXt" id="n-xoRSXt" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-4156479466 grid-item-lite">
+                            <figure class="jsx-601706704 jsx-1656282388 media-wrapper fill-parent with-caption">
+                                <div class="jsx-601706704 jsx-1656282388 media-wrapper-children fill-parent remove-line-height">
+                                    <div role="application" class="jsx-2097380653 video-container jsx-3833509269">
+                                        <video controls="" disablepictureinpicture="" controlslist="nodownload noplaybackrate" data-blockid="n-xoRSXt" playsinline="" preload="metadata" class="jsx-2097380653 video inline-video jsx-eb988bfaa7cc9e3" poster="https://axaxl-gis.cloud.esriuk.com/portal/sharing/rest/content/items/67450b3900324f8595d01d432864853e/resources/BqEBU35t1MEsalY9fA72t.jpeg?w=2927&amp;token=lwaCC7VkgD4F6tHBhEyuE1EQDJR2pnv6A2TFxNiieYZvmIaeR-WTcATWccwiI5-3vPowXKJ6buLZgpY3FW2oA3hfw4jC3DALF183unG9qgzO-4qChYmjlA6gEQwyGyyKSPdsh_5_FTOe4ZOKUCAsrXysuQd1AYK_XDK87Zwt4lvzW8Me9LJD3W6pvJmHI4UxHhOQUfk5typmMjql3CyzFbr1DyBus66o5hJ6RMYbTA0.">
+                                            <source src="https://axaxl-gis.cloud.esriuk.com/portal/sharing/rest/content/items/67450b3900324f8595d01d432864853e/resources/emdWsKDl_rwavoaLCmkqA.mp4?token=lwaCC7VkgD4F6tHBhEyuE1EQDJR2pnv6A2TFxNiieYZvmIaeR-WTcATWccwiI5-3vPowXKJ6buLZgpY3FW2oA3hfw4jC3DALF183unG9qgzO-4qChYmjlA6gEQwyGyyKSPdsh_5_FTOe4ZOKUCAsrXysuQd1AYK_XDK87Zwt4lvzW8Me9LJD3W6pvJmHI4UxHhOQUfk5typmMjql3CyzFbr1DyBus66o5hJ6RMYbTA0."
+                                            type="video/mp4" class="jsx-2097380653">
+                                        </video>
+                                    </div>
+                                </div>
+                                <figcaption id="caption-:r2g:" class="jsx-2202166192 caption">
+                                    <p data-testid="TextInput" class="text-input"><span data-testid="CustomText-Color" class="jsx-1641539686">Attribute Table Tutorial</span></p>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <div data-blockid="n-Q6jHBs" id="n-Q6jHBs" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-4047807227 separator-wrapper">
+                                <hr class="jsx-4047807227 separator line-double">
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-jZnbv4" id="n-jZnbv4" class="jsx-1546074281 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <h2 id=":r2h:" data-testid="Heading" class="jsx-1477146942 heading responsive jsx-830050296">How to query a single location point?</h2></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-FziT8R" id="n-FziT8R" class="jsx-1471472552 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <p data-testid="Paragraph" class="jsx-1038466964 jsx-1783560110 medium responsive">You can identify the NATCAT Risk Profile, in line with AXA XL Risk Consulting standards (STAR), by dropping a pin at your desired location and extract hazard ratings. The outputs of running single look up are in tabular
+                                    format and can be exported as an Excel spreadsheet. The below video demonstrates how to use the single look up function. </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-aaXSDg" id="n-aaXSDg" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-4156479466 grid-item-lite">
+                            <figure class="jsx-601706704 jsx-1656282388 media-wrapper fill-parent with-caption">
+                                <div class="jsx-601706704 jsx-1656282388 media-wrapper-children fill-parent remove-line-height">
+                                    <div role="application" class="jsx-2097380653 video-container jsx-3833509269">
+                                        <video controls="" disablepictureinpicture="" controlslist="nodownload noplaybackrate" data-blockid="n-aaXSDg" playsinline="" preload="metadata" class="jsx-2097380653 video inline-video jsx-eb988bfaa7cc9e3" poster="https://axaxl-gis.cloud.esriuk.com/portal/sharing/rest/content/items/67450b3900324f8595d01d432864853e/resources/CRow_pswO4cwtoiCsI5rm.jpeg?w=2927&amp;token=lwaCC7VkgD4F6tHBhEyuE1EQDJR2pnv6A2TFxNiieYZvmIaeR-WTcATWccwiI5-3vPowXKJ6buLZgpY3FW2oA3hfw4jC3DALF183unG9qgzO-4qChYmjlA6gEQwyGyyKSPdsh_5_FTOe4ZOKUCAsrXysuQd1AYK_XDK87Zwt4lvzW8Me9LJD3W6pvJmHI4UxHhOQUfk5typmMjql3CyzFbr1DyBus66o5hJ6RMYbTA0.">
+                                            <source src="https://axaxl-gis.cloud.esriuk.com/portal/sharing/rest/content/items/67450b3900324f8595d01d432864853e/resources/8bAdfMAHK-RPz783COv7k.mp4?token=lwaCC7VkgD4F6tHBhEyuE1EQDJR2pnv6A2TFxNiieYZvmIaeR-WTcATWccwiI5-3vPowXKJ6buLZgpY3FW2oA3hfw4jC3DALF183unG9qgzO-4qChYmjlA6gEQwyGyyKSPdsh_5_FTOe4ZOKUCAsrXysuQd1AYK_XDK87Zwt4lvzW8Me9LJD3W6pvJmHI4UxHhOQUfk5typmMjql3CyzFbr1DyBus66o5hJ6RMYbTA0."
+                                            type="video/mp4" class="jsx-2097380653">
+                                        </video>
+                                    </div>
+                                </div>
+                                <figcaption id="caption-:r2j:" class="jsx-2202166192 caption">
+                                    <p data-testid="TextInput" class="text-input"><span data-testid="CustomText-Color" class="jsx-1641539686">Single Look Up Demonstration</span></p>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <div data-blockid="n-Vz1cos" id="n-Vz1cos" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-4047807227 separator-wrapper">
+                                <hr class="jsx-4047807227 separator line-double">
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-xiD8Li" id="n-xiD8Li" class="jsx-1546074281 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <h2 id=":r2k:" data-testid="Heading" class="jsx-1477146942 heading responsive jsx-830050296">I have a schedule of values (SOV) - How can I upload that into Polaris?</h2></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-HTvceA" id="n-HTvceA" class="jsx-1142427656 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <h3 id=":r2l:" data-testid="Heading" class="jsx-1477146942 heading responsive jsx-830050296"><span data-testid="CustomText-Color" class="jsx-501368823">DISCLAIMER: This feature is only available in Polaris+</span></h3></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-OOSbA1" id="n-OOSbA1" class="jsx-478975946 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-1685969039 jsx-168337177 button-viewer-container"><a href="https://axaxl-gis.cloud.esriuk.com/apps/Templates/SOV.csv" target="_blank" rel="noreferrer noopener nofollow" class="jsx-1685969039 button-viewer jsx-168337177">Download SOV Template</a></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-YMR1c7" id="n-YMR1c7" class="jsx-1471472552 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <p data-testid="Paragraph" class="jsx-1038466964 jsx-1783560110 medium responsive">The CSV Upload tool (Align) allows the user to upload a SOV and uses Bing Geocoding to convert addresses to coordinate points. The results report on the hazard reading for each location, including MunichRe and JBA flood
+                                    layers in STAR format, as well as the data quality of the geocoding. The video below runs through how to use the CSV upload tool. </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-zPXtMV" id="n-zPXtMV" class="jsx-1142427656 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <h3 id=":r2n:" data-testid="Heading" class="jsx-1477146942 heading responsive jsx-830050296">File Requirements</h3></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-6hQcqq" id="n-6hQcqq" class="jsx-1471472552 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <p data-testid="Paragraph" class="jsx-1038466964 jsx-1783560110 medium responsive">Disclaimer: The file must be in comma separated values format (CSV), not XLSX (Standard Excel) format. Please save your excel workbooks </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-T6zTKs" id="n-T6zTKs" class="jsx-1471472552 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <p data-testid="Paragraph" class="jsx-1038466964 jsx-1783560110 medium responsive">The CSV file you wish to upload into Polaris must adhere to the standard outlined below, otherwise there is risk of inaccurate geocoding (location) outputs or reading errors within the system.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-3MuZx9" id="n-3MuZx9" class="jsx-1471472552 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <p data-testid="Paragraph" class="jsx-1038466964 jsx-1783560110 medium responsive">Language: English Alphabet &amp; Numerical Values Only. Other languages (e.g. German, Finnish) are not readable in the Polaris system. Additionally, converted special characters (\u02) may be accepted but will cause significant
+                                    inaccuracies. </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-5ZIi9A" id="n-5ZIi9A" class="jsx-1142427656 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <h4 id=":r2r:" data-testid="Heading" class="jsx-1477146942 heading responsive jsx-830050296">Field Requirements</h4></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-R3ymRB" id="n-R3ymRB" class="jsx-1471472552 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <p data-testid="Paragraph" class="jsx-1038466964 jsx-1783560110 medium responsive">In Polaris, uploading an MOF is simple. Simply select the file to upload and enter into the required parameter fields the minimum filter values. The video below demonstrates this process.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-OMgb82" id="n-OMgb82" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-2389004380 grid-item-lite full-width">
+                            <figure class="jsx-776381998 jsx-1656282388 media-wrapper fill-parent">
+                                <div class="jsx-776381998 jsx-1656282388 media-wrapper-children jsx-ed88a43c993a805a table-media-wrapper fill-parent remove-line-height">
+                                    <div class="jsx-c43dc8bf9f73ed69 " tabindex="0" role="region">
+                                        <table class="jsx-1170645673 fit-content">
+                                            <thead>
+                                                <tr>
+                                                    <th scope="col" class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area"><strong data-testid="CustomText-Bold" class="jsx-5eded4394ab87caf">Field Name</strong></p>
+                                                        </div>
+                                                    </th>
+                                                    <th scope="col" class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area"><strong data-testid="CustomText-Bold" class="jsx-5eded4394ab87caf">State</strong></p>
+                                                        </div>
+                                                    </th>
+                                                    <th scope="col" class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area"><strong data-testid="CustomText-Bold" class="jsx-5eded4394ab87caf">Condition</strong></p>
+                                                        </div>
+                                                    </th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Address</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Required</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Mandatory if no lat/long provided.</p>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">PostalCode</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Required</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Post Code / Zip Code</p>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">City</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Optional</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area"></p>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">State</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Optional</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area"></p>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Country</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Recommended</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Increases geocoding quality. Country must be specified as an ISO Alpha-2 Country Code specified <a target="_blank" rel="noreferrer noopener" data-id="3yEdhzA" href="https://www.iban.com/country-codes"
+                                                                class="jsx-4110514109 underline-solid"><span contenteditable="false" class="jsx-1f24ab0bc0e7a45f">&nbsp;</span>here<span contenteditable="false" class="jsx-1f24ab0bc0e7a45f">&nbsp;</span></a></p>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Latitude</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Required</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Mandatory if no address provided.</p>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Longitude</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Required</p>
+                                                        </div>
+                                                    </td>
+                                                    <td class="jsx-3734744487 regular cell">
+                                                        <div class="jsx-1542743683 cell-content jsx-2650547707 viewer">
+                                                            <p data-testid="TextArea" class="jsx-2325519447 text-area">Mandatory if no address provided.</p>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </figure>
+                        </div>
+                    </div>
+                    <div data-blockid="n-ibuqbY" id="n-ibuqbY" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-4156479466 grid-item-lite">
+                            <figure class="jsx-601706704 jsx-1656282388 media-wrapper fill-parent with-caption">
+                                <div class="jsx-601706704 jsx-1656282388 media-wrapper-children fill-parent remove-line-height">
+                                    <div role="application" class="jsx-2097380653 video-container jsx-3833509269">
+                                        <video controls="" disablepictureinpicture="" controlslist="nodownload noplaybackrate" data-blockid="n-ibuqbY" playsinline="" preload="metadata" class="jsx-2097380653 video inline-video jsx-eb988bfaa7cc9e3" poster="https://axaxl-gis.cloud.esriuk.com/portal/sharing/rest/content/items/67450b3900324f8595d01d432864853e/resources/jaKnfGglsr8XB1o6x4uCR.jpeg?w=2927&amp;token=lwaCC7VkgD4F6tHBhEyuE1EQDJR2pnv6A2TFxNiieYZvmIaeR-WTcATWccwiI5-3vPowXKJ6buLZgpY3FW2oA3hfw4jC3DALF183unG9qgzO-4qChYmjlA6gEQwyGyyKSPdsh_5_FTOe4ZOKUCAsrXysuQd1AYK_XDK87Zwt4lvzW8Me9LJD3W6pvJmHI4UxHhOQUfk5typmMjql3CyzFbr1DyBus66o5hJ6RMYbTA0."></video>
+                                    </div>
+                                </div>
+                                <figcaption id="caption-:r2t:" class="jsx-2202166192 caption">
+                                    <p data-testid="TextInput" class="text-input"><span data-testid="CustomText-Color" class="jsx-1641539686">CSV Upload Tool Demonstration</span></p>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <div data-blockid="n-WS9TzW" id="n-WS9TzW" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-4047807227 separator-wrapper">
+                                <hr class="jsx-4047807227 separator line-double">
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-6TjAlP" id="n-6TjAlP" class="jsx-1546074281 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <h2 id=":r2u:" data-testid="Heading" class="jsx-1477146942 heading responsive jsx-830050296">How do I upload an MOF?</h2></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-2GnqRm" id="n-2GnqRm" class="jsx-1471472552 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <p data-testid="Paragraph" class="jsx-1038466964 jsx-1783560110 medium responsive">In Polaris, uploading an MOF is simple. Simply select the file to upload and enter into the required parameter fields the minimum filter values. The video below demonstrates this process.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-zYSAQ8" id="n-zYSAQ8" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-4156479466 grid-item-lite">
+                            <figure class="jsx-601706704 jsx-1656282388 media-wrapper fill-parent with-caption">
+                                <div class="jsx-601706704 jsx-1656282388 media-wrapper-children fill-parent remove-line-height">
+                                    <div role="application" class="jsx-2097380653 video-container jsx-3833509269">
+                                        <video controls="" disablepictureinpicture="" controlslist="nodownload noplaybackrate" data-blockid="n-zYSAQ8" playsinline="" preload="metadata" class="jsx-2097380653 video inline-video jsx-eb988bfaa7cc9e3" poster="https://axaxl-gis.cloud.esriuk.com/portal/sharing/rest/content/items/67450b3900324f8595d01d432864853e/resources/ttebVxTCoNY_nwX6CSt1M.jpeg?w=2927&amp;token=lwaCC7VkgD4F6tHBhEyuE1EQDJR2pnv6A2TFxNiieYZvmIaeR-WTcATWccwiI5-3vPowXKJ6buLZgpY3FW2oA3hfw4jC3DALF183unG9qgzO-4qChYmjlA6gEQwyGyyKSPdsh_5_FTOe4ZOKUCAsrXysuQd1AYK_XDK87Zwt4lvzW8Me9LJD3W6pvJmHI4UxHhOQUfk5typmMjql3CyzFbr1DyBus66o5hJ6RMYbTA0."></video>
+                                    </div>
+                                </div>
+                                <figcaption id="caption-:r30:" class="jsx-2202166192 caption">
+                                    <p data-testid="TextInput" class="text-input"><span data-testid="CustomText-Color" class="jsx-1641539686">MOF Upload Tool Demonstration</span></p>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <div data-blockid="n-0tLAYW" id="n-0tLAYW" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-4047807227 separator-wrapper">
+                                <hr class="jsx-4047807227 separator line-double">
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-o3xYbT" id="n-o3xYbT" class="jsx-1546074281 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <h2 id=":r31:" data-testid="Heading" class="jsx-1477146942 heading responsive jsx-830050296">How do I upload an account from RMS database?</h2></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-E1kRcs" id="n-E1kRcs" class="jsx-1471472552 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <p data-testid="Paragraph" class="jsx-1038466964 jsx-1783560110 medium responsive">Using the Search &amp; Import Quote tools, you can upload an account into Polaris. The video below details the process requirements to successfully import an account. </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-esxh0Y" id="n-esxh0Y" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <figure class="jsx-601706704 jsx-1656282388 media-wrapper fill-parent with-caption">
+                                <div class="jsx-601706704 jsx-1656282388 media-wrapper-children fill-parent remove-line-height">
+                                    <div role="application" class="jsx-2097380653 video-container jsx-3833509269">
+                                        <video controls="" disablepictureinpicture="" controlslist="nodownload noplaybackrate" data-blockid="n-esxh0Y" playsinline="" preload="metadata" class="jsx-2097380653 video inline-video jsx-eb988bfaa7cc9e3" poster="https://axaxl-gis.cloud.esriuk.com/portal/sharing/rest/content/items/67450b3900324f8595d01d432864853e/resources/wqcdwVFCQUXseWLWTrPcU.jpeg?w=2927&amp;token=lwaCC7VkgD4F6tHBhEyuE1EQDJR2pnv6A2TFxNiieYZvmIaeR-WTcATWccwiI5-3vPowXKJ6buLZgpY3FW2oA3hfw4jC3DALF183unG9qgzO-4qChYmjlA6gEQwyGyyKSPdsh_5_FTOe4ZOKUCAsrXysuQd1AYK_XDK87Zwt4lvzW8Me9LJD3W6pvJmHI4UxHhOQUfk5typmMjql3CyzFbr1DyBus66o5hJ6RMYbTA0."></video>
+                                    </div>
+                                </div>
+                                <figcaption id="caption-:r33:" class="jsx-2202166192 caption">
+                                    <p data-testid="TextInput" class="text-input"><span data-testid="CustomText-Color" class="jsx-1641539686">Import &amp; Search Quote (Account Upload) Demonstration</span></p>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <div data-blockid="n-sjylj1" id="n-sjylj1" class="jsx-2603506410 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-4047807227 separator-wrapper">
+                                <hr class="jsx-4047807227 separator line-double">
+                            </div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-3CVarT" id="n-3CVarT" class="jsx-1546074281 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <h2 id=":r34:" data-testid="Heading" class="jsx-1477146942 heading responsive jsx-830050296">Contact Us</h2></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-hXts3z" id="n-hXts3z" class="jsx-478975946 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-1685969039 jsx-168337177 button-viewer-container"><a href="mailto:CAS-CBA2-Globalriskmaps@axaxl.com" target="_blank" rel="noreferrer noopener nofollow" class="jsx-1685969039 button-viewer jsx-168337177">IT Support</a></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-eFuZBC" id="n-eFuZBC" class="jsx-478975946 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-1685969039 jsx-168337177 button-viewer-container"><a href="mailto:NatCat-techquestions@axaxl.com" target="_blank" rel="noreferrer noopener nofollow" class="jsx-1685969039 button-viewer jsx-168337177">General Inquiries</a></div>
+                        </div>
+                    </div>
+                    <div data-blockid="n-neTy02" id="n-neTy02" class="jsx-1471472552 layout-wrapper">
+                        <div class="jsx-2504587240 grid-item-lite">
+                            <div class="jsx-3483947070 text-viewer">
+                                <p data-testid="Paragraph" class="jsx-1038466964 jsx-1783560110 medium responsive"></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="jsx-3003113446 story-content-clearfix"></div>
+                </article>
+            </main>
+        </div>
+    </div>
+    <script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{},"pathname":"/router","readyKey":"pathname=/router\u0026query={}","shouldDisplayErrorPage":false},"page":"/router","query":{},"buildId":"T5Vv7r4xRDEohVzMJwBCT","assetPrefix":"/portal/apps/storymaps","nextExport":true,"isFallback":false,"appGip":true,"scriptLoader":[]}</script>
+    <next-route-announcer>
+        <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;"></p>
+    </next-route-announcer>
+    <div class="jsx-2414235052 toast-frame storymaps-root-external"></div>
+    <script src="/portal/apps/storymaps/_next/static/chunks/4e973673-9b7a18df6d2dbd41.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/33411-8b3370700d53c305.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/96628-610e176ec611bac9.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/21283-5b71439100fe3e66.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/10491-6a568460b16d68f3.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/26062-a8c2a46f542377df.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/79988-28686784c3fd52df.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/51853-35d514cc497f4d90.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/61455-1cecf35d4c550584.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/2220-6d4f855258a1f3fe.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/8249-a38b12bba681f06e.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/57873-5382b001bd7ecd24.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/24513-be38d1499cf81f0a.js"></script>
+    <script src="/portal/apps/storymaps/_next/static/chunks/pages/stories/preview-6723bae371cd2ff7.js"></script>
+</body>
+
+</html>
