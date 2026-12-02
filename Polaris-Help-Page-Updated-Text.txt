@@ -1,0 +1,145 @@
+POLARIS V3
+Help and user guide
+AXA XL Risk Consulting | NATCAT & Geospatial Solutions
+
+GET STARTED WITH POLARIS
+
+Polaris is AXA XL’s web mapping application, developed by the Geospatial Solutions Team in ArcGIS Experience Builder. Use it to explore historical and modelled natural catastrophe (NATCAT) hazards, assess an individual location and view account locations on a map. Polaris brings together data from approved providers and lets you import your own location or account data.
+
+Choose a starting point:
+
+- Explore the map to find a location and view hazard layers.
+- Assess a single location to obtain a NATCAT risk profile and export the results.
+- Upload an SOV to assess multiple locations in Polaris+.
+- Import an MOF or import an account from RMS to work with account data.
+
+NAVIGATE THE MAP
+
+Polaris uses a single-page layout with three panels:
+
+- Left panel — layers and legend: choose which data layers to display and use the legend to interpret their colours and symbols.
+- Centre panel — map: explore locations and view the selected layers.
+- Right panel — tools: access the location assessment, query and import tools.
+
+To begin: use the search function to find your area of interest, turn on the relevant layers in the left panel and check the legend before interpreting the map. The demonstration below shows how to search and switch layers on or off.
+
+Demonstration: navigate the map and manage layers
+
+VIEW AND FILTER THE ATTRIBUTE TABLE
+
+Use the attribute table to review a layer’s records or the results returned by a tool.
+
+1. Select the arrow at the bottom of the map to expand the attribute table.
+2. In the layer list, open the three-dot menu (…) beside the layer you want to inspect.
+3. Select View in Attribute Table to load its records.
+4. Use the table’s filters to focus on the records you need.
+
+The demonstration below shows how to open tool outputs in the table and filter the results.
+
+Demonstration: view and filter the attribute table
+
+ASSESS A SINGLE LOCATION
+
+Use Single Look Up to obtain a NATCAT risk profile for one location. Hazard ratings are presented in line with AXA XL Risk Consulting’s STAR standards.
+
+1. Find the location on the map and open Single Look Up in the tools panel.
+2. Place a pin at the location you want to assess. Check that the pin is positioned correctly.
+3. Run the assessment and review the hazard ratings in the results table.
+4. Export the results as an Excel spreadsheet if you need a copy.
+
+The demonstration below walks through the assessment and its results.
+
+Demonstration: assess a single location
+
+UPLOAD A SCHEDULE OF VALUES (SOV)
+
+AVAILABLE IN POLARIS+ ONLY
+
+Download the SOV CSV template: https://axaxl-gis.cloud.esriuk.com/apps/Templates/SOV.csv
+
+In Polaris+, use CSV Upload (Align) to import a schedule of values (SOV) and assess multiple locations. The tool converts addresses into map coordinates through geocoding. Results include location-level hazard ratings in STAR format, including Munich Re and JBA flood data, together with geocoding quality information.
+
+1. Download the SOV CSV template and enter your locations, using one row per location.
+2. Check the file format and field requirements below, then save the completed file as CSV.
+3. Open CSV Upload (Align) and select your CSV file for upload.
+4. Review the mapped locations and geocoding quality alongside the hazard results. Investigate poorly matched locations before using their ratings.
+
+PREPARE YOUR CSV FILE
+
+File format: upload a comma-separated values file (.csv). Excel workbooks (.xlsx) are not accepted by this tool. In Excel, use Save As and select a CSV file type; changing the filename extension alone does not convert the file.
+
+Template and column names: use the SOV template and keep its column headings unchanged, including spelling and spacing. Complete the required fields before uploading. Incorrect headings or missing location information can cause import errors or unreliable geocoding.
+
+Address characters: use unaccented Latin letters (A–Z) and numbers in address text. Convert accented letters to their plain-letter equivalents and check for unsupported characters or escaped character strings before uploading. These can reduce geocoding accuracy even when the file is accepted.
+
+CSV FIELD REQUIREMENTS
+
+For each location, provide an Address or a complete Latitude and Longitude pair. If you do not provide an address, both coordinate fields are required. PostalCode is required; Country is recommended to improve address matching. Use the field names exactly as shown in the template.
+
+Address
+Requirement: Required if coordinates are missing
+The location’s street address. Required unless both Latitude and Longitude are provided.
+
+PostalCode
+Requirement: Required
+The location’s postcode or ZIP code. Keep any leading zeros.
+
+City
+Requirement: Optional
+The city or town, where available.
+
+State
+Requirement: Optional
+The state, province or region, where available.
+
+Country
+Requirement: Recommended
+Use a two-letter ISO 3166-1 alpha-2 code, such as GB for the United Kingdom or US for the United States. See the ISO 3166-1 alpha-2 country code list.
+
+Latitude
+Requirement: Required if Address is missing
+The latitude of the location. Provide it together with Longitude.
+
+Longitude
+Requirement: Required if Address is missing
+The longitude of the location. Provide it together with Latitude; check that the two values are not swapped.
+
+ISO 3166-1 alpha-2 country code list: https://www.iban.com/country-codes
+
+Demonstration: upload an SOV in Polaris+
+
+IMPORT AN MOF
+
+Use the MOF upload tool to import an MOF into Polaris.
+
+1. Select the MOF file you want to upload.
+2. Complete the required parameters, including the minimum filter values.
+3. Run the import and review the returned output.
+
+Refer to the demonstration below for the required inputs and filter settings.
+
+Demonstration: import an MOF
+
+IMPORT AN ACCOUNT FROM RMS
+
+Use the Search & Import Quote tools to find and import an account from the RMS database.
+
+1. Search for the account you want to bring into Polaris.
+2. Check that you have selected the correct account and complete the required import parameters.
+3. Import the account and review the returned locations and data.
+
+Refer to the demonstration below for the search criteria and import parameters.
+
+Demonstration: import an account from RMS
+
+GET HELP
+
+Technical support: CAS-CBA2-Globalriskmaps@axaxl.com
+
+Application and data enquiries: NatCat-techquestions@axaxl.com
+
+Choose Technical support for access problems, errors or tools that are not working as expected. Choose Application and data enquiries for questions about using Polaris or its hazard data.
+
+When reporting an issue, include the tool or layer name, the steps you followed, the exact error message and a screenshot where possible.
+
+CSV upload checklist: confirm the file is saved as .csv, its column names match the template and all required fields are complete. Check country codes, coordinate pairs and address characters if locations are missing or appear in the wrong place.
